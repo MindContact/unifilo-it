@@ -1,0 +1,53 @@
+# Publishes site/ (generated and committed) to GitHub Pages at every push to
+# main that touches the pages or their sources.
+#
+# In the repository: Pages with source "GitHub Actions" and the custom domain
+# (Settings → Pages); the repository variable APP_URL holds the address of the
+# app, which the "open the editor" buttons point to. No secret.
+name: pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'page.html', 'texts.json', 'build.py', 'scripts/test.sh', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pages are up to date with their sources, no email address in them
+        run: scripts/test.sh
+      - name: Address of the app
+        env:
+          APP_URL: ${{ vars.APP_URL }}
+        run: |
+          case "$APP_URL" in
+            https://*) ;;
+            *) echo "::error::repository variable APP_URL missing or not https"; exit 1 ;;
+          esac
+          grep -q "^const APP_URL = '';$" site/assets/site.js
+          sed -i "s|^const APP_URL = '';$|const APP_URL = '${APP_URL}';|" site/assets/site.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Unifilo — Scrivi il quadro, lo schema si disegna da solo</title>
+  <meta name="description" content="Editor di testo per quadri elettrici civili e del terziario: una riga per dispositivo, schema unifilare e avvisi mentre scrivi.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script>
+    // Before first paint, so a saved theme never flashes the other one.
+    try {
+      var theme = localStorage.getItem('unifilo.theme');
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  </script>
+  <script src="https://forms.mindcontact.net/v1/widget.js" defer></script>
+  <script src="assets/site.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Unifilo">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <rect width="32" height="32" rx="7" />
+          <path d="M16 5v7M16 27v-6M16 21 9.5 12" fill="none" stroke-width="2.4" stroke-linecap="round" />
+          <path d="m13 9 6 6m0-6-6 6" fill="none" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        Unifilo
+      </a>
+      <nav class="nav" aria-label="Sezioni">
+        <a href="#how">Come funziona</a>
+        <a href="#features">Funzioni</a>
+        <a href="#soon">In arrivo</a>
+        <a href="#contact">Contatti</a>
+      </nav>
+      <p class="lang"><strong>IT</strong><a href="en/" hreflang="en" lang="en">EN</a></p>
+      <button type="button" class="icon-button" id="theme-toggle" data-to-dark="Passa al tema scuro" data-to-light="Passa al tema chiaro">
+        <span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span>
+      </button>
+      <a class="button small" href="#contact" data-app-link>Apri l’editor</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Q1.1 mt 1P+N C16 -&gt; &quot;Prese cucina&quot;</p>
+        <h1>Scrivi il quadro. <em>Lo schema si disegna da solo.</em></h1>
+        <p class="lead">Unifilo è un editor di testo per quadri elettrici civili e del terziario. Una riga per dispositivo, il rientro dice chi alimenta chi: lo schema unifilare e gli avvisi si aggiornano mentre scrivi.</p>
+        <p class="actions">
+          <a class="button" href="#contact" data-app-link>Apri l’editor</a>
+          <a class="button ghost" href="#contact">Scrivimi</a>
+        </p>
+
+        <div class="demo">
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>quadro-generale.txt</span></p>
+            <pre class="code"><span class="c"># Appartamento, 6 kW monofase</span>
+<span class="k">quadro</span> QG <span class="s">&quot;Quadro generale&quot;</span> <span class="n">230V</span> <span class="n">1F+N</span> <span class="n">6kW</span> TT <span class="n">4.5kA</span>
+<span class="k">guide</span> <span class="n">2x12</span>
+
+<span class="t">Q0</span> <span class="k">mt</span> <span class="n">2P</span> <span class="n">C32</span> <span class="n">4.5kA</span> <span class="s">&quot;Generale&quot;</span>
+  <span class="t">Q1</span> <span class="k">diff</span> <span class="n">2P</span> <span class="n">40A</span> <span class="n">30mA</span> A
+    <span class="t">Q1.1</span> <span class="k">mt</span> <span class="n">1P+N</span> <span class="n">C16</span> <span class="n">4.5kA</span> <span class="c">-&gt;</span> <span class="s">&quot;Prese cucina&quot;</span> <span class="n">2.5mm</span> <span class="n">18m</span> <span class="n">2000W</span>
+    <span class="t">Q1.2</span> <span class="k">mt</span> <span class="n">1P+N</span> <span class="n">C16</span> <span class="n">4.5kA</span> <span class="c">-&gt;</span> <span class="s">&quot;Prese zona giorno&quot;</span> <span class="n">2.5mm</span> <span class="n">22m</span> <span class="n">1500W</span>
+    <span class="t">Q1.3</span> <span class="k">mt</span> <span class="n">1P+N</span> <span class="n">C10</span> <span class="n">4.5kA</span> <span class="c">-&gt;</span> <span class="s">&quot;Luci&quot;</span> <span class="n">1.5mm</span> <span class="n">25m</span> <span class="n">400W</span>
+  <span class="t">Q2</span> <span class="k">diff</span> <span class="n">2P</span> <span class="n">25A</span> <span class="n">30mA</span> F
+    <span class="t">Q2.1</span> <span class="k">mt</span> <span class="n">1P+N</span> <span class="n">C16</span> <span class="n">4.5kA</span> <span class="c">-&gt;</span> <span class="s">&quot;Lavatrice&quot;</span> <span class="n">2.5mm</span> <span class="n">12m</span> <span class="n">2200W</span>
+    <span class="t">Q2.2</span> <span class="k">mt</span> <span class="n">1P+N</span> <span class="n">C16</span> <span class="n">4.5kA</span> <span class="c">-&gt;</span> <span class="s">&quot;Forno&quot;</span> <span class="n">2.5mm</span> <span class="n">9m</span> <span class="n">2500W</span>
+  <span class="t">Q3</span> <span class="k">mtd</span> <span class="n">1P+N</span> <span class="n">C10</span> <span class="n">30mA</span> A <span class="n">4.5kA</span> <span class="c">-&gt;</span> <span class="s">&quot;Caldaia&quot;</span> <span class="n">1.5mm</span> <span class="n">15m</span> <span class="n">150W</span></pre>
+          </div>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>schema unifilare</span></p>
+            <div class="sheet">
+              <img src="assets/schema-it.svg" width="860" height="552" alt="Schema unifilare del quadro generale di un appartamento, generato dal testo a fianco">
+            </div>
+            <p class="notice"><code>riga 10</code>Q2 (25 A) non è protetto dal sovraccarico: gli interruttori a valle sommano 32 A e a monte non c’è un magnetotermico adeguato.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>Dal testo allo schema in tre mosse</h2>
+        <p class="sub">Niente simboli da trascinare, niente linee da raddrizzare.</p>
+        <ol class="steps">
+          <li><b>1</b><h3>Scrivi</h3><p>Sigla, tipo, dati: «Q1 diff 2P 40A 30mA». In italiano o in inglese, anche mescolati.</p></li>
+          <li><b>2</b><h3>Guarda</h3><p>Lo schema unifilare si ridisegna a ogni tasto. Clicca un dispositivo per tornare alla sua riga.</p></li>
+          <li><b>3</b><h3>Esporta</h3><p>Scarica lo schema in SVG, nero su bianco, pronto per la stampa o per il tuo CAD.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>Fatto per chi i quadri li cabla</h2>
+        <p class="sub">Impianti civili e del terziario, monofase e trifase.</p>
+        <ul class="features">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M8 18h12"/></svg><h3>Un linguaggio che si legge</h3><p>mt, diff, mtd, sezionatore, spd. Oppure mcb, rccb, rcbo: le parole inglesi valgono uguale.</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M5 21v-6h14v6M12 9v6"/></svg><h3>Schema sempre allineato</h3><p>Il disegno nasce dal testo: non può restare indietro rispetto a quello che hai scritto.</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 20h18zM12 10v5M12 17.5v.5"/></svg><h3>Avvisi mentre scrivi</h3><p>Cavo sottile per l’interruttore, caduta di tensione, linea senza differenziale, moduli che non stanno sulle guide.</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17v.5M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18"/></svg><h3>Guida in linea</h3><p>Passa il mouse su una parola per sapere cos’è. F1 apre la guida, Ctrl K i comandi.</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9"/></svg><h3>Tema chiaro e scuro</h3><p>Segue il sistema o lo scegli tu. Lo schema esportato resta nero su bianco.</p></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3>Il progetto è testo semplice</h3><p>Si copia, si confronta, si incolla in una mail. Nessun formato chiuso.</p></li>
+        </ul>
+        <p class="caution">Le verifiche di Unifilo sono indicative: aiutano a non sbagliare mentre si abbozza il quadro, non sostituiscono il progetto e le verifiche secondo la norma CEI 64-8.</p>
+      </div>
+    </section>
+
+    <section id="soon">
+      <div class="wrap">
+        <h2>In arrivo</h2>
+        <p class="sub">Il lavoro in programma, in ordine.</p>
+        <ul class="soon">
+          <li>PDF con cartiglio</li>
+          <li>Progetti salvati online e condivisi con un link</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Vuoi provarlo sul tuo prossimo quadro?</h2>
+        <p class="sub">Scrivimi che impianti fai e cosa ti servirebbe: rispondo di persona.</p>
+        <div
+          class="contact"
+          data-mc-contact
+          data-lang="it"
+          data-label-name="Come ti chiami"
+          data-label-email="La tua e-mail"
+          data-label-message="Cosa mi vuoi dire"
+          data-label-button="Manda"
+        ></div>
+        <noscript><p>Il modulo di contatto richiede JavaScript.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Unifilo è un progetto MindContact di Luttino Roberto · P.IVA 10699860010</p>
+      <p>Nessun cookie né tracciamento.</p>
+      <p><a href="#privacy-form">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

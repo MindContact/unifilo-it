@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="{{base}}favicon.svg">
+  <link rel="stylesheet" href="{{base}}assets/site.css">
+  <script>
+    // Before first paint, so a saved theme never flashes the other one.
+    try {
+      var theme = localStorage.getItem('unifilo.theme');
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  </script>
+  <script src="https://forms.mindcontact.net/v1/widget.js" defer></script>
+  <script src="{{base}}assets/site.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="{{name}}">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <rect width="32" height="32" rx="7" />
+          <path d="M16 5v7M16 27v-6M16 21 9.5 12" fill="none" stroke-width="2.4" stroke-linecap="round" />
+          <path d="m13 9 6 6m0-6-6 6" fill="none" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        {{name}}
+      </a>
+      <nav class="nav" aria-label="{{nav_label}}">
+        <a href="#how">{{nav_how}}</a>
+        <a href="#features">{{nav_features}}</a>
+        <a href="#soon">{{nav_soon}}</a>
+        <a href="#contact">{{nav_contact}}</a>
+      </nav>
+      <p class="lang">{{lang_switch}}</p>
+      <button type="button" class="icon-button" id="theme-toggle" data-to-dark="{{theme_to_dark}}" data-to-light="{{theme_to_light}}">
+        <span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span>
+      </button>
+      <a class="button small" href="#contact" data-app-link>{{cta_app}}</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">{{eyebrow}}</p>
+        <h1>{{h1}}</h1>
+        <p class="lead">{{lead}}</p>
+        <p class="actions">
+          <a class="button" href="#contact" data-app-link>{{cta_app}}</a>
+          <a class="button ghost" href="#contact">{{cta_contact}}</a>
+        </p>
+
+        <div class="demo">
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>{{demo_text_title}}</span></p>
+            <pre class="code">{{code}}</pre>
+          </div>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>{{demo_schema_title}}</span></p>
+            <div class="sheet">
+              <img src="{{base}}assets/schema-{{lang}}.svg" width="860" height="552" alt="{{demo_alt}}">
+            </div>
+            <p class="notice"><code>{{notice_where}}</code>{{notice}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>{{how_h2}}</h2>
+        <p class="sub">{{how_sub}}</p>
+        <ol class="steps">
+{{steps}}
+        </ol>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>{{features_h2}}</h2>
+        <p class="sub">{{features_sub}}</p>
+        <ul class="features">
+{{features}}
+        </ul>
+        <p class="caution">{{caution}}</p>
+      </div>
+    </section>
+
+    <section id="soon">
+      <div class="wrap">
+        <h2>{{soon_h2}}</h2>
+        <p class="sub">{{soon_sub}}</p>
+        <ul class="soon">
+{{soon}}
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>{{contact_h2}}</h2>
+        <p class="sub">{{contact_sub}}</p>
+        <div
+          class="contact"
+          data-mc-contact
+          data-lang="{{lang}}"
+          data-label-name="{{label_name}}"
+          data-label-email="{{label_email}}"
+          data-label-message="{{label_message}}"
+          data-label-button="{{label_button}}"
+        ></div>
+        <noscript><p>{{noscript}}</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>{{footer_owner}}</p>
+      <p>{{footer_tracking}}</p>
+      <p><a href="#privacy-form">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
