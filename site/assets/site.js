@@ -30,11 +30,13 @@ if (api) {
       if (!offer.active) return;
       const figures = { ...offer.founders, ...offer.referral };
       for (const el of document.querySelectorAll('[data-offer-text]')) {
-        const template = el.dataset.offerNone && figures.left === 0 ? el.dataset.offerNone : el.dataset.offerText;
-        el.textContent = template.replace(/\{(\w+)\}/g, (_, name) => figures[name] ?? '');
+        el.textContent = el.dataset.offerText.replace(/\{(\w+)\}/g, (_, name) => figures[name] ?? '');
       }
       const bar = document.querySelector('[data-offer-bar]');
       bar.style.width = `${figures.seats ? Math.round((figures.taken / figures.seats) * 100) : 100}%`;
+      // Invitations start when the founder seats are all taken: the app says when.
+      const part = offer.referral.active ? 'referral' : 'founders';
+      document.querySelector(`[data-offer-part="${part}"]`).hidden = false;
       for (const el of document.querySelectorAll('[data-offer]')) el.hidden = false;
     })
     // The app not answering is not the visitor's problem: the page stays as it is, without the offer.

@@ -87,23 +87,24 @@
       </div>
     </div>
 
-    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there. -->
+    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there.
+         One card at a time: the founders while seats are left, the invitations after. -->
     <section id="offer" data-offer hidden>
       <div class="wrap">
         <h2>Launch offer</h2>
         <p class="sub">For those who join now, while Unifilo grows.</p>
         <div class="offer">
-          <article class="offer-card founders">
+          <article class="offer-card founders" data-offer-part="founders" hidden>
             <p class="offer-tag">Founders</p>
             <h3 data-offer-text="{freeMonths} months free, then {discountPercent}% off for good"></h3>
             <p data-offer-text="For the first {seats} who confirm their account."></p>
             <div class="seats">
               <div class="seats-bar" aria-hidden="true"><i data-offer-bar></i></div>
-              <p data-offer-text="{left} of {seats} seats left" data-offer-none="No founder seats left"></p>
+              <p data-offer-text="{left} of {seats} seats left"></p>
             </div>
             <p class="actions"><a class="button" href="#contact" data-app-link data-app-path="signup">Take your seat</a></p>
           </article>
-          <article class="offer-card">
+          <article class="offer-card" data-offer-part="referral" hidden>
             <p class="offer-tag">Bring a colleague</p>
             <h3 data-offer-text="{months} months free each"></h3>
             <p data-offer-text="When you sign up you get a link to pass on to colleagues. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months."></p>

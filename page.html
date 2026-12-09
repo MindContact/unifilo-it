@@ -75,23 +75,24 @@
       </div>
     </div>
 
-    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there. -->
+    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there.
+         One card at a time: the founders while seats are left, the invitations after. -->
     <section id="offer" data-offer hidden>
       <div class="wrap">
         <h2>{{offer_h2}}</h2>
         <p class="sub">{{offer_sub}}</p>
         <div class="offer">
-          <article class="offer-card founders">
+          <article class="offer-card founders" data-offer-part="founders" hidden>
             <p class="offer-tag">{{offer_founders_tag}}</p>
             <h3 data-offer-text="{{offer_founders_title}}"></h3>
             <p data-offer-text="{{offer_founders_text}}"></p>
             <div class="seats">
               <div class="seats-bar" aria-hidden="true"><i data-offer-bar></i></div>
-              <p data-offer-text="{{offer_seats}}" data-offer-none="{{offer_seats_none}}"></p>
+              <p data-offer-text="{{offer_seats}}"></p>
             </div>
             <p class="actions"><a class="button" href="#contact" data-app-link data-app-path="signup">{{offer_cta}}</a></p>
           </article>
-          <article class="offer-card">
+          <article class="offer-card" data-offer-part="referral" hidden>
             <p class="offer-tag">{{offer_referral_tag}}</p>
             <h3 data-offer-text="{{offer_referral_title}}"></h3>
             <p data-offer-text="{{offer_referral_text}}"></p>
