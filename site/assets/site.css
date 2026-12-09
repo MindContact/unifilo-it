@@ -753,6 +753,19 @@ dialog button {
   object-position: center top;
 }
 
+/* The video: as wide as the text column allows, never taller than the screen. */
+.promo {
+  display: block;
+  width: 100%;
+  max-width: 60rem;
+  height: auto;
+  max-height: 80vh;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #0b1017;
+  box-shadow: var(--shadow);
+}
+
 /* Questions and answers: closed at first, all in the page for who searches. */
 .faq {
   display: grid;

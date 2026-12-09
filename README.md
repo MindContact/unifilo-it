@@ -73,6 +73,7 @@ touches the pages or their sources. To set up, once:
 | `build.py` | Builds the two pages; a missing text stops the build |
 | `site/` | What is published: the generated pages, `assets/` (styles, script, the sample diagrams, the IBM Plex typeface in `fonts/` with its licence), `favicon.svg` |
 | `scripts/test.sh` | Verification gate |
+| `site/assets/unifilo-promo.mp4`, `video-poster.jpg` | The promo video and its still, made in the app's repository; copied here by hand when remade (then update `VIDEO_DATE` in `build.py`) |
 | `scripts/og.py` | Remakes the share images from the first headline and the sample diagram (needs Chrome) |
 | `scripts/shots.py` | Remakes the pictures of the "what you get" list from a running app (needs Pillow and Chrome) |
 | `.github/workflows/pages.yml` | Publication to GitHub Pages |

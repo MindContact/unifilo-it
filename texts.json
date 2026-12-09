@@ -192,7 +192,11 @@
       ]
     ],
     "og_alt": "Unifilo: il testo di un quadro elettrico e lo schema unifilare che ne esce",
-    "about": "Unifilo è un CAD a testo per quadri elettrici civili e del terziario: si descrive il quadro una riga per dispositivo e dal testo escono schema unifilare, fronte quadro, distinta con computo, tabella delle linee, etichette e PDF con cartiglio."
+    "about": "Unifilo è un CAD a testo per quadri elettrici civili e del terziario: si descrive il quadro una riga per dispositivo e dal testo escono schema unifilare, fronte quadro, distinta con computo, tabella delle linee, etichette e PDF con cartiglio.",
+    "video_h2": "Guardalo in 40 secondi",
+    "video_sub": "Il testo di un quadro scritto riga per riga, e lo schema che si disegna da solo.",
+    "video_label": "Video: Unifilo in 40 secondi",
+    "nav_video": "Video"
   },
   "en": {
     "title": "Unifilo — Write the panel: diagram, lists and PDF come out of the text",
@@ -387,6 +391,10 @@
       ]
     ],
     "og_alt": "Unifilo: the text of an electrical panel and the single-line diagram that comes out of it",
-    "about": "Unifilo is a text-driven CAD for residential and commercial electrical panels: you describe the panel one line per device and the text gives the single-line diagram, front view, bill of materials with costs, circuit table, labels and a PDF with a title block."
+    "about": "Unifilo is a text-driven CAD for residential and commercial electrical panels: you describe the panel one line per device and the text gives the single-line diagram, front view, bill of materials with costs, circuit table, labels and a PDF with a title block.",
+    "video_h2": "See it in 40 seconds",
+    "video_sub": "The text of a panel written line by line, and the diagram drawing itself. Captions are in Italian.",
+    "video_label": "Video: Unifilo in 40 seconds",
+    "nav_video": "Video"
   }
 }
