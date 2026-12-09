@@ -38,7 +38,7 @@ toggle.addEventListener('click', () => {
 const claim = document.getElementById('claim');
 const claims = JSON.parse(claim?.dataset.claims ?? '[]');
 if (claims.length > 1) {
-  const HOLD_MS = 8000; // time a claim stays readable
+  const HOLD_MS = 8000; // time a complete claim stays still, counted from when it has settled
   const STEP_MS = 60; // one frame of the effect
   const SETTLE_EVERY = 3; // frames between one letter settling and the next
   const GLYPHS = 'ABCDEFGHKLMNPQRSTUVXYZ0123456789<>/|[]#+=-';
@@ -73,7 +73,6 @@ if (claims.length > 1) {
 
   let index = 0;
   const next = async () => {
-    if (document.hidden) return;
     const out = claim.textContent;
     index = (index + 1) % claims.length;
     const text = plain(claims[index]);
@@ -95,10 +94,17 @@ if (claims.length > 1) {
     claim.innerHTML = claims[index];
   };
 
+  // The pause starts when the claim is complete, not when it began to appear.
+  const hold = () =>
+    setTimeout(async () => {
+      if (!document.hidden) await next();
+      hold();
+    }, HOLD_MS);
+
   const start = () => {
     reserve();
     addEventListener('resize', reserve);
-    setInterval(next, HOLD_MS);
+    hold();
   };
   // Measured with the real typeface, or the reserved height would be wrong.
   (document.fonts?.ready ?? Promise.resolve()).then(start);
