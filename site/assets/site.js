@@ -6,7 +6,12 @@ const APP_URL = '';
 const soon = document.getElementById('app-soon');
 for (const link of document.querySelectorAll('[data-app-link]')) {
   // Some buttons go to a page of the app, like the sign-up.
-  if (APP_URL) link.href = APP_URL.replace(/\/?$/, '/') + (link.dataset.appPath ?? '');
+  if (APP_URL) {
+    link.href = APP_URL.replace(/\/?$/, '/') + (link.dataset.appPath ?? '');
+    // The app is another site: it opens in a new tab and the landing stays where it was.
+    link.target = '_blank';
+    link.rel = 'noopener';
+  }
   else
     link.addEventListener('click', (event) => {
       event.preventDefault();
