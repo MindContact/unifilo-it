@@ -72,6 +72,9 @@ def render(template: str, lang: str, texts: dict) -> str:
         else '<a href="../" hreflang="it" lang="it">IT</a><strong>EN</strong>'
     )
     values["code"] = highlight(texts["code"])
+    # The headline is the first claim; the page script rotates the others in.
+    values["h1"] = texts["claims"][0]
+    values["claims"] = html.escape(json.dumps(texts["claims"], ensure_ascii=False))
     for key in ("eyebrow", "description", "demo_alt"):
         values[key] = html.escape(texts[key])
     values["steps"] = "\n".join(

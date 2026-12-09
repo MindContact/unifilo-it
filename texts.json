@@ -12,7 +12,12 @@
     "cta_app": "Apri l’editor",
     "cta_contact": "Scrivimi",
     "eyebrow": "Q1.1 mt 1P+N C16 -> \"Prese cucina\"",
-    "h1": "Scrivi il quadro. <em>Lo schema si disegna da solo.</em>",
+    "claims": [
+      "Scrivi il quadro. <em>Lo schema si disegna da solo.</em>",
+      "Il quadro, <em>una riga alla volta.</em>",
+      "Dal testo <em>allo schema unifilare.</em>",
+      "Meno mouse, <em>più quadri.</em>"
+    ],
     "lead": "Unifilo è un editor di testo per quadri elettrici civili e del terziario. Una riga per dispositivo, il rientro dice chi alimenta chi: lo schema unifilare e gli avvisi si aggiornano mentre scrivi.",
     "demo_text_title": "quadro-generale.txt",
     "demo_schema_title": "schema unifilare",
@@ -22,19 +27,52 @@
     "how_h2": "Dal testo allo schema in tre mosse",
     "how_sub": "Niente simboli da trascinare, niente linee da raddrizzare.",
     "steps": [
-      ["Scrivi", "Sigla, tipo, dati: «Q1 diff 2P 40A 30mA». In italiano o in inglese, anche mescolati."],
-      ["Guarda", "Lo schema unifilare si ridisegna a ogni tasto. Clicca un dispositivo per tornare alla sua riga."],
-      ["Esporta", "Scarica lo schema in SVG, nero su bianco, pronto per la stampa o per il tuo CAD."]
+      [
+        "Scrivi",
+        "Sigla, tipo, dati: «Q1 diff 2P 40A 30mA». In italiano o in inglese, anche mescolati."
+      ],
+      [
+        "Guarda",
+        "Lo schema unifilare si ridisegna a ogni tasto. Clicca un dispositivo per tornare alla sua riga."
+      ],
+      [
+        "Esporta",
+        "Scarica lo schema in SVG, nero su bianco, pronto per la stampa o per il tuo CAD."
+      ]
     ],
     "features_h2": "Fatto per chi i quadri li cabla",
     "features_sub": "Impianti civili e del terziario, monofase e trifase.",
     "features": [
-      ["text", "Un linguaggio che si legge", "mt, diff, mtd, sezionatore, spd. Oppure mcb, rccb, rcbo: le parole inglesi valgono uguale."],
-      ["tree", "Schema sempre allineato", "Il disegno nasce dal testo: non può restare indietro rispetto a quello che hai scritto."],
-      ["alert", "Avvisi mentre scrivi", "Cavo sottile per l’interruttore, caduta di tensione, linea senza differenziale, moduli che non stanno sulle guide."],
-      ["help", "Guida in linea", "Passa il mouse su una parola per sapere cos’è. F1 apre la guida, Ctrl K i comandi."],
-      ["theme", "Tema chiaro e scuro", "Segue il sistema o lo scegli tu. Lo schema esportato resta nero su bianco."],
-      ["file", "Il progetto è testo semplice", "Si copia, si confronta, si incolla in una mail. Nessun formato chiuso."]
+      [
+        "text",
+        "Un linguaggio che si legge",
+        "mt, diff, mtd, sezionatore, spd. Oppure mcb, rccb, rcbo: le parole inglesi valgono uguale."
+      ],
+      [
+        "tree",
+        "Schema sempre allineato",
+        "Il disegno nasce dal testo: non può restare indietro rispetto a quello che hai scritto."
+      ],
+      [
+        "alert",
+        "Avvisi mentre scrivi",
+        "Cavo sottile per l’interruttore, caduta di tensione, linea senza differenziale, moduli che non stanno sulle guide."
+      ],
+      [
+        "help",
+        "Guida in linea",
+        "Passa il mouse su una parola per sapere cos’è. F1 apre la guida, Ctrl K i comandi."
+      ],
+      [
+        "theme",
+        "Tema chiaro e scuro",
+        "Segue il sistema o lo scegli tu. Lo schema esportato resta nero su bianco."
+      ],
+      [
+        "file",
+        "Il progetto è testo semplice",
+        "Si copia, si confronta, si incolla in una mail. Nessun formato chiuso."
+      ]
     ],
     "caution": "Le verifiche di Unifilo sono indicative: aiutano a non sbagliare mentre si abbozza il quadro, non sostituiscono il progetto e le verifiche secondo la norma CEI 64-8.",
     "soon_h2": "In arrivo",
@@ -67,7 +105,12 @@
     "cta_app": "Open the editor",
     "cta_contact": "Write to me",
     "eyebrow": "Q1.1 mcb 1P+N C16 -> \"Kitchen sockets\"",
-    "h1": "Write the panel. <em>The diagram draws itself.</em>",
+    "claims": [
+      "Write the panel. <em>The diagram draws itself.</em>",
+      "The panel, <em>one line at a time.</em>",
+      "From text <em>to single-line diagram.</em>",
+      "Less mouse, <em>more panels.</em>"
+    ],
     "lead": "Unifilo is a text editor for residential and commercial electrical panels. One line per device, indentation says what feeds what: the single-line diagram and the notices update as you type.",
     "demo_text_title": "main-board.txt",
     "demo_schema_title": "single-line diagram",
@@ -77,19 +120,52 @@
     "how_h2": "From text to diagram in three moves",
     "how_sub": "No symbols to drag, no lines to straighten.",
     "steps": [
-      ["Write", "Tag, type, data: “Q1 rccb 2P 40A 30mA”. In English or Italian, even mixed."],
-      ["Look", "The single-line diagram redraws at every keystroke. Click a device to jump back to its line."],
-      ["Export", "Download the diagram as SVG, black on white, ready to print or to bring into your CAD."]
+      [
+        "Write",
+        "Tag, type, data: “Q1 rccb 2P 40A 30mA”. In English or Italian, even mixed."
+      ],
+      [
+        "Look",
+        "The single-line diagram redraws at every keystroke. Click a device to jump back to its line."
+      ],
+      [
+        "Export",
+        "Download the diagram as SVG, black on white, ready to print or to bring into your CAD."
+      ]
     ],
     "features_h2": "Made for people who wire panels",
     "features_sub": "Residential and commercial installations, single-phase and three-phase.",
     "features": [
-      ["text", "A language you can read", "mcb, rccb, rcbo, switch, spd. Or mt, diff, mtd: the Italian words work the same."],
-      ["tree", "A diagram that keeps up", "The drawing comes from the text: it cannot fall behind what you wrote."],
-      ["alert", "Notices as you type", "Cable too thin for its breaker, voltage drop, a circuit with no residual protection, modules that do not fit the rails."],
-      ["help", "Help where you write", "Hover a word to see what it is. F1 opens the guide, Ctrl K the commands."],
-      ["theme", "Light and dark theme", "It follows your system or your choice. The exported diagram stays black on white."],
-      ["file", "The project is plain text", "Copy it, compare it, paste it into an email. No closed format."]
+      [
+        "text",
+        "A language you can read",
+        "mcb, rccb, rcbo, switch, spd. Or mt, diff, mtd: the Italian words work the same."
+      ],
+      [
+        "tree",
+        "A diagram that keeps up",
+        "The drawing comes from the text: it cannot fall behind what you wrote."
+      ],
+      [
+        "alert",
+        "Notices as you type",
+        "Cable too thin for its breaker, voltage drop, a circuit with no residual protection, modules that do not fit the rails."
+      ],
+      [
+        "help",
+        "Help where you write",
+        "Hover a word to see what it is. F1 opens the guide, Ctrl K the commands."
+      ],
+      [
+        "theme",
+        "Light and dark theme",
+        "It follows your system or your choice. The exported diagram stays black on white."
+      ],
+      [
+        "file",
+        "The project is plain text",
+        "Copy it, compare it, paste it into an email. No closed format."
+      ]
     ],
     "caution": "Unifilo’s checks are indicative: they help avoid slips while sketching the panel, they do not replace a design and its verification under IEC 60364.",
     "soon_h2": "Coming next",

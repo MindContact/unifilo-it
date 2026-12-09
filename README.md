@@ -34,7 +34,8 @@ Edit `page.html` (layout) or `texts.json` (copy, it/en) and rebuild. `site/index
 The contact form is the [mindcontact-forms](https://forms.mindcontact.net) widget. It takes the
 site from the page's host name: that host must be listed in the `SITES` of the forms service,
 otherwise sends are refused (as they are on `localhost`). No email address appears on any page, and
-there are no third-party fonts, analytics or cookies.
+nothing is loaded from third parties but that widget: the typeface (IBM Plex, SIL Open Font
+License) is served from `site/assets/fonts/`, and there are no analytics or cookies.
 
 ## Publication
 
@@ -51,8 +52,8 @@ touches the pages or their sources. To set up, once:
 | Path | Content |
 |---|---|
 | `page.html` | Layout of the page, with `{{placeholders}}` |
-| `texts.json` | Copy, Italian and English |
+| `texts.json` | Copy, Italian and English. `claims` are the headlines: the first is in the page, the script rotates the others in |
 | `build.py` | Builds the two pages; a missing text stops the build |
-| `site/` | What is published: the generated pages, `assets/` (styles, script, the sample diagrams), `favicon.svg` |
+| `site/` | What is published: the generated pages, `assets/` (styles, script, the sample diagrams, the IBM Plex typeface in `fonts/` with its licence), `favicon.svg` |
 | `scripts/test.sh` | Verification gate |
 | `.github/workflows/pages.yml` | Publication to GitHub Pages |
