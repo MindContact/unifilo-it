@@ -32,7 +32,8 @@ if (api) {
       for (const el of document.querySelectorAll('[data-offer-text]')) {
         el.textContent = el.dataset.offerText.replace(/\{(\w+)\}/g, (_, name) => figures[name] ?? '');
       }
-      // Lines of the offer that hold only when the app says so, like the founders' t-shirt.
+      // Lines of the offer that hold only when the app says so: the founders' t-shirt,
+      // and the note on the free months, which is for when invitations are on (`active`).
       for (const el of document.querySelectorAll('[data-offer-if]')) el.hidden = !figures[el.dataset.offerIf];
       const bar = document.querySelector('[data-offer-bar]');
       bar.style.width = `${figures.seats ? Math.round((figures.taken / figures.seats) * 100) : 100}%`;
