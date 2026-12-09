@@ -34,6 +34,7 @@
         Unifilo
       </a>
       <nav class="nav" aria-label="Sections">
+        <a href="#offer" data-offer hidden>Offer</a>
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
         <a href="#soon">Coming next</a>
@@ -85,6 +86,32 @@
         </div>
       </div>
     </div>
+
+    <!-- Shown by the page script only while the app says the offer is on: every figure comes from there. -->
+    <section id="offer" data-offer hidden>
+      <div class="wrap">
+        <h2>Launch offer</h2>
+        <p class="sub">For those who join now, while Unifilo grows.</p>
+        <div class="offer">
+          <article class="offer-card founders">
+            <p class="offer-tag">Founders</p>
+            <h3 data-offer-text="{freeMonths} months free, then {discountPercent}% off for good"></h3>
+            <p data-offer-text="For the first {seats} who confirm their account."></p>
+            <div class="seats">
+              <div class="seats-bar" aria-hidden="true"><i data-offer-bar></i></div>
+              <p data-offer-text="{left} of {seats} seats left" data-offer-none="No founder seats left"></p>
+            </div>
+            <p class="actions"><a class="button" href="#contact" data-app-link data-app-path="signup">Take your seat</a></p>
+          </article>
+          <article class="offer-card">
+            <p class="offer-tag">Bring a colleague</p>
+            <h3 data-offer-text="{months} months free each"></h3>
+            <p data-offer-text="When you sign up you get a link to pass on to colleagues. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months."></p>
+          </article>
+        </div>
+        <p class="caution">The free months count from when the service becomes a paid one.</p>
+      </div>
+    </section>
 
     <section id="how">
       <div class="wrap">

@@ -5,7 +5,8 @@ const APP_URL = '';
 
 const soon = document.getElementById('app-soon');
 for (const link of document.querySelectorAll('[data-app-link]')) {
-  if (APP_URL) link.href = APP_URL;
+  // Some buttons go to a page of the app, like the sign-up.
+  if (APP_URL) link.href = APP_URL.replace(/\/?$/, '/') + (link.dataset.appPath ?? '');
   else
     link.addEventListener('click', (event) => {
       event.preventDefault();
@@ -14,6 +15,31 @@ for (const link of document.querySelectorAll('[data-app-link]')) {
 }
 // A click on the backdrop closes it, like the button.
 soon.addEventListener('click', (event) => event.target === soon && soon.close());
+
+// Address of the app's API, written in at publish time from the repository
+// variable API_URL. The launch offer is read from there: its section shows
+// only while the app says the offer is on, with the app's own figures.
+const API_URL = '';
+const DEV_API_URL = 'http://localhost:4312';
+
+const api = API_URL || (['localhost', '127.0.0.1'].includes(location.hostname) ? DEV_API_URL : '');
+if (api) {
+  fetch(`${api.replace(/\/$/, '')}/promo`)
+    .then((response) => (response.ok ? response.json() : { active: false }))
+    .then((offer) => {
+      if (!offer.active) return;
+      const figures = { ...offer.founders, ...offer.referral };
+      for (const el of document.querySelectorAll('[data-offer-text]')) {
+        const template = el.dataset.offerNone && figures.left === 0 ? el.dataset.offerNone : el.dataset.offerText;
+        el.textContent = template.replace(/\{(\w+)\}/g, (_, name) => figures[name] ?? '');
+      }
+      const bar = document.querySelector('[data-offer-bar]');
+      bar.style.width = `${figures.seats ? Math.round((figures.taken / figures.seats) * 100) : 100}%`;
+      for (const el of document.querySelectorAll('[data-offer]')) el.hidden = false;
+    })
+    // The app not answering is not the visitor's problem: the page stays as it is, without the offer.
+    .catch(() => undefined);
+}
 
 const root = document.documentElement;
 const toggle = document.getElementById('theme-toggle');

@@ -607,3 +607,73 @@ dialog button {
   font-family: inherit;
   cursor: pointer;
 }
+
+.offer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+  margin: 1.6rem 0 1rem;
+}
+
+.offer-card {
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
+
+.offer-card.founders {
+  border-color: var(--accent);
+}
+
+.offer-tag {
+  margin: 0 0 0.6rem;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.offer-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.45rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.offer-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.seats {
+  margin: 1.2rem 0;
+}
+
+.seats p {
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.seats-bar {
+  height: 0.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  overflow: hidden;
+}
+
+.seats-bar i {
+  display: block;
+  height: 100%;
+  min-width: 0.5rem;
+  border-radius: inherit;
+  background: var(--accent);
+}
+
+.offer-card .actions {
+  margin: 0;
+}

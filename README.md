@@ -30,6 +30,7 @@ Edit `page.html` (layout) or `texts.json` (copy, it/en) and rebuild. `site/index
 | Where | Name | What |
 |---|---|---|
 | Repository variable | `APP_URL` | Public address of the app (`https://…`). The workflow writes it into `site/assets/site.js` at publish time; in the repository it stays empty. While the variable is not set, the "open the editor" buttons open a "coming soon" notice instead of the app |
+| Repository variable | `API_URL` | Public address of the app's API (`https://…/api`). The launch offer (founders, bring a colleague, seats left) is read from its `/promo` and shown only while the app says the offer is on; every figure is the app's. Not set: no offer on the page. On `localhost` the page asks the app's dev API on port 4312 |
 
 The contact form is the [mindcontact-forms](https://forms.mindcontact.net) widget. It takes the
 site from the page's host name: that host must be listed in the `SITES` of the forms service,
