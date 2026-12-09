@@ -35,9 +35,9 @@
       </a>
       <nav class="nav" aria-label="{{nav_label}}">
         <a href="#offer" data-offer hidden>{{nav_offer}}</a>
+        <a href="#outputs">{{nav_outputs}}</a>
         <a href="#how">{{nav_how}}</a>
         <a href="#features">{{nav_features}}</a>
-        <a href="#soon">{{nav_soon}}</a>
         <a href="#contact">{{nav_contact}}</a>
       </nav>
       <p class="lang">{{lang_switch}}</p>
@@ -103,6 +103,24 @@
       </div>
     </section>
 
+    <section id="outputs">
+      <div class="wrap">
+        <h2>{{outputs_h2}}</h2>
+        <p class="sub">{{outputs_sub}}</p>
+        <div class="outputs">
+          <ul class="output-list">
+{{outputs}}
+          </ul>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>{{front_title}}</span></p>
+            <div class="sheet">
+              <img src="{{base}}assets/front-{{lang}}.svg" width="{{front_width}}" height="{{front_height}}" alt="{{front_alt}}" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="how">
       <div class="wrap">
         <h2>{{how_h2}}</h2>
@@ -117,20 +135,16 @@
       <div class="wrap">
         <h2>{{features_h2}}</h2>
         <p class="sub">{{features_sub}}</p>
-        <ul class="features">
-{{features}}
+        <ul class="groups">
+{{groups}}
         </ul>
-        <p class="caution">{{caution}}</p>
       </div>
     </section>
 
-    <section id="soon">
+    <section id="sign">
       <div class="wrap">
-        <h2>{{soon_h2}}</h2>
-        <p class="sub">{{soon_sub}}</p>
-        <ul class="soon">
-{{soon}}
-        </ul>
+        <h2>{{sign_h2}}</h2>
+        <p class="caution">{{caution}}</p>
       </div>
     </section>
 

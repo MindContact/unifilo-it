@@ -2,8 +2,8 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <title>Unifilo — Scrivi il quadro, lo schema si disegna da solo</title>
-  <meta name="description" content="Editor di testo per quadri elettrici civili e del terziario: una riga per dispositivo, schema unifilare e avvisi mentre scrivi.">
+  <title>Unifilo — Scrivi il quadro: schema, distinta e PDF escono dal testo</title>
+  <meta name="description" content="CAD a testo per quadri elettrici civili e del terziario: una riga per dispositivo e hai schema unifilare, fronte quadro, distinta, computo, etichette e PDF con il tuo cartiglio.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
@@ -35,9 +35,9 @@
       </a>
       <nav class="nav" aria-label="Sezioni">
         <a href="#offer" data-offer hidden>Offerta</a>
+        <a href="#outputs">Cosa ottieni</a>
         <a href="#how">Come funziona</a>
         <a href="#features">Funzioni</a>
-        <a href="#soon">In arrivo</a>
         <a href="#contact">Contatti</a>
       </nav>
       <p class="lang"><strong>IT</strong><a href="en/" hreflang="en" lang="en">EN</a></p>
@@ -53,7 +53,7 @@
       <div class="wrap">
         <p class="eyebrow">Q1.1 mt 1P+N C16 -&gt; &quot;Prese cucina&quot;</p>
         <h1 id="claim" data-claims="[&quot;Scrivi il quadro. &lt;em&gt;Lo schema si disegna da solo.&lt;/em&gt;&quot;, &quot;Il quadro, &lt;em&gt;una riga alla volta.&lt;/em&gt;&quot;, &quot;Dal testo &lt;em&gt;allo schema unifilare.&lt;/em&gt;&quot;, &quot;Meno mouse, &lt;em&gt;più quadri.&lt;/em&gt;&quot;]">Scrivi il quadro. <em>Lo schema si disegna da solo.</em></h1>
-        <p class="lead">Unifilo è un editor di testo per quadri elettrici civili e del terziario. Una riga per dispositivo, il rientro dice chi alimenta chi: lo schema unifilare e gli avvisi si aggiornano mentre scrivi.</p>
+        <p class="lead">Unifilo è il CAD a testo per quadri elettrici civili e del terziario. Scrivi una riga per dispositivo: schema unifilare, fronte quadro, distinta, computo e PDF con il tuo cartiglio escono dal testo, sempre allineati.</p>
         <p class="actions">
           <a class="button" href="#contact" data-app-link>Apri l’editor</a>
           <a class="button ghost" href="#contact">Scrivimi</a>
@@ -115,14 +115,37 @@
       </div>
     </section>
 
+    <section id="outputs">
+      <div class="wrap">
+        <h2>Un testo, tutti i documenti del quadro</h2>
+        <p class="sub">Li scrivi una volta sola. Cambi una riga e si aggiornano tutti.</p>
+        <div class="outputs">
+          <ul class="output-list">
+          <li><h3>Schema unifilare</h3><p>Simboli, sigle, tarature, cavi e carichi. Si ridisegna a ogni tasto.</p></li>
+          <li><h3>Fronte quadro</h3><p>I dispositivi sulle guide DIN nell’ordine in cui li scrivi, con i moduli occupati e quelli liberi.</p></li>
+          <li><h3>Distinta e computo</h3><p>Dispositivi raggruppati, metri di cavo per sezione, e il totale con i prezzi del tuo catalogo.</p></li>
+          <li><h3>Tabella delle linee</h3><p>Per ogni linea: protezione, differenziale, Ib, Iz e caduta di tensione.</p></li>
+          <li><h3>PDF con cartiglio</h3><p>Logo e dati della tua impresa, committente, cantiere, data e revisione su ogni foglio.</p></li>
+          <li><h3>Etichette del quadro</h3><p>Strisce a misura dei moduli, con sigla e nome della linea. Stampi, tagli, infili.</p></li>
+          </ul>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>fronte quadro</span></p>
+            <div class="sheet">
+              <img src="assets/front-it.svg" width="476" height="342" alt="Fronte quadro con i dispositivi disposti su due guide DIN, generato dallo stesso testo" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="how">
       <div class="wrap">
-        <h2>Dal testo allo schema in tre mosse</h2>
+        <h2>Dal testo al documento in tre mosse</h2>
         <p class="sub">Niente simboli da trascinare, niente linee da raddrizzare.</p>
         <ol class="steps">
-          <li><b>1</b><h3>Scrivi</h3><p>Sigla, tipo, dati: «Q1 diff 2P 40A 30mA». In italiano o in inglese, anche mescolati.</p></li>
-          <li><b>2</b><h3>Guarda</h3><p>Lo schema unifilare si ridisegna a ogni tasto. Clicca un dispositivo per tornare alla sua riga.</p></li>
-          <li><b>3</b><h3>Esporta</h3><p>Scarica lo schema in SVG, nero su bianco, pronto per la stampa o per il tuo CAD.</p></li>
+          <li><b>1</b><h3>Scrivi</h3><p>Sigla, tipo, dati: «Q1 diff 2P 40A 30mA». In italiano o in inglese, anche mescolati. Il rientro dice chi alimenta chi.</p></li>
+          <li><b>2</b><h3>Controlla</h3><p>Gli avvisi ti seguono mentre scrivi: protezioni mancanti, cavi sottili, caduta di tensione, fasi sbilanciate, guide piene.</p></li>
+          <li><b>3</b><h3>Consegna</h3><p>PDF con il tuo cartiglio, collegamento per il cliente, etichette per il quadro, DXF per il CAD.</p></li>
         </ol>
       </div>
     </section>
@@ -130,33 +153,28 @@
     <section id="features">
       <div class="wrap">
         <h2>Fatto per chi i quadri li cabla</h2>
-        <p class="sub">Impianti civili e del terziario, monofase e trifase.</p>
-        <ul class="features">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M8 18h12"/></svg><h3>Un linguaggio che si legge</h3><p>mt, diff, mtd, sezionatore, spd. Oppure mcb, rccb, rcbo: le parole inglesi valgono uguale.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M5 21v-6h14v6M12 9v6"/></svg><h3>Schema sempre allineato</h3><p>Il disegno nasce dal testo: non può restare indietro rispetto a quello che hai scritto.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 20h18zM12 10v5M12 17.5v.5"/></svg><h3>Avvisi mentre scrivi</h3><p>Cavo sottile per l’interruttore, caduta di tensione, linea senza differenziale, moduli che non stanno sulle guide.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17v.5M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18"/></svg><h3>Guida in linea</h3><p>Passa il mouse su una parola per sapere cos’è. F1 apre la guida, Ctrl K i comandi.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9"/></svg><h3>Tema chiaro e scuro</h3><p>Segue il sistema o lo scegli tu. Lo schema esportato resta nero su bianco.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3>Il progetto è testo semplice</h3><p>Si copia, si confronta, si incolla in una mail. Nessun formato chiuso.</p></li>
+        <p class="sub">Impianti civili e del terziario, monofase e trifase, dal quadretto d’appartamento al generale con i suoi sottoquadri.</p>
+        <ul class="groups">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M8 18h12"/></svg><h3>Scrivi</h3><ul><li>Parole da quadrista: mt, diff, mtd, sezionatore, spd. Quelle inglesi valgono uguale.</li><li>Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.</li><li>Blocchi di righe da riusare e modelli da cui partire: l’appartamento tipo lo scrivi una volta.</li><li>Più quadri nello stesso testo: il generale alimenta i sottoquadri e le potenze risalgono da sole.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M5 21v-6h14v6M12 9v6"/></svg><h3>Disegna</h3><ul><li>Schema unifilare e fronte quadro nascono dal testo: non possono restare indietro.</li><li>Clicchi un dispositivo e torni alla sua riga.</li><li>Trifase: scrivi L1, L2, L3 e vedi i carichi fase per fase.</li><li>Esporti in SVG per la stampa e in DXF per il CAD.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3>Conta</h3><ul><li>Il tuo catalogo articoli, scritto a mano o incollato da un foglio di calcolo.</li><li>Scrivi art:CODICE sulla riga: la distinta mostra marca e descrizione, il fronte prende la larghezza vera.</li><li>Il computo somma i tuoi prezzi, articolo per articolo.</li><li>Liste esportabili in CSV per il preventivo.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 20h18zM12 10v5M12 17.5v.5"/></svg><h3>Verifica</h3><ul><li>Avvisi mentre scrivi: cavo sottile per l’interruttore, caduta di tensione, linea senza differenziale o senza magnetotermico.</li><li>Carico oltre la taglia, potenza oltre la fornitura, potere di interruzione sotto la corrente di cortocircuito.</li><li>Fasi sbilanciate e dispositivi che non stanno sulle guide.</li><li>Il riepilogo delle verifiche entra nel documento.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5 16-3.5-6.5zM11.5 13.5 20 4"/></svg><h3>Consegna</h3><ul><li>PDF su fogli A4 con cartiglio: la tua impresa la imposti una volta, finisce su ogni documento.</li><li>Collegamento in sola lettura: il cliente vede e stampa lo schema senza account, e non vede il tuo testo.</li><li>Lo schema è a posto? Lo dichiari a norma tu, con la tua abilitazione: il documento porta la tua dichiarazione e il tuo nome.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3zM3 11h18"/></svg><h3>Organizza</h3><ul><li>Schemi salvati in cartelle: cliente, cantiere, edificio.</li><li>Uno stato per ogni schema: bozza, da revisionare, in produzione, archiviato.</li><li>Ricerca in nomi, committenti, note e testi.</li><li>Venti versioni per schema, da confrontare e riprendere. Cestino di trenta giorni.</li><li>In squadra: titolare, redattore, revisore. Storia e commenti su ogni schema.</li></ul></li>
         </ul>
-        <p class="caution">Le verifiche di Unifilo sono indicative: aiutano a non sbagliare mentre si abbozza il quadro, non sostituiscono il progetto e le verifiche secondo la norma CEI 64-8.</p>
       </div>
     </section>
 
-    <section id="soon">
+    <section id="sign">
       <div class="wrap">
-        <h2>In arrivo</h2>
-        <p class="sub">Il lavoro in programma, in ordine.</p>
-        <ul class="soon">
-          <li>PDF con cartiglio</li>
-          <li>Progetti salvati online e condivisi con un link</li>
-        </ul>
+        <h2>Le verifiche aiutano. La firma è tua.</h2>
+        <p class="caution">Le verifiche di Unifilo sono indicative: aiutano a non dimenticare nulla mentre si scrive il quadro, non sostituiscono il progetto e le verifiche secondo la norma CEI 64-8. Quando lo schema è a posto lo dichiari tu, con la tua abilitazione professionale: da lì il documento riporta la tua dichiarazione con il tuo nome.</p>
       </div>
     </section>
 
     <section id="contact">
       <div class="wrap">
-        <h2>Vuoi provarlo sul tuo prossimo quadro?</h2>
+        <h2>Vuoi usarlo sul tuo prossimo quadro?</h2>
         <p class="sub">Scrivimi che impianti fai e cosa ti servirebbe: rispondo di persona.</p>
         <div
           class="contact"
@@ -181,7 +199,7 @@
   <footer>
     <div class="wrap">
       <p>Unifilo è un progetto MindContact di Luttino Roberto · P.IVA 10699860010</p>
-      <p>Nessun cookie né tracciamento.</p>
+      <p>Nessun cookie né tracciamento. Caratteri e immagini serviti da qui.</p>
       <p><a href="#privacy-form">Privacy</a></p>
     </div>
   </footer>

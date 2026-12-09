@@ -1,8 +1,8 @@
 # unifilo.it
 
 The presentation site of Unifilo, a text-driven CAD for electrical panels: you describe the panel
-as text and get the single-line diagram, the front view, the bill of materials and the circuit
-schedule. One static page, in Italian (`/`) and English (`/en/`), published with GitHub Pages.
+as text and get the single-line diagram, the front view, the bill of materials with costs, the
+circuit table, labels and a PDF with your title block. One static page, in Italian (`/`) and English (`/en/`), published with GitHub Pages.
 
 The app itself lives elsewhere; this repository holds only the site.
 
@@ -21,7 +21,10 @@ scripts/test.sh -u     # same, accepting the regenerated pages
 python3 -m http.server -d site 4311   # preview at http://localhost:4311
 ```
 
-Edit `page.html` (layout) or `texts.json` (copy, it/en) and rebuild. `site/index.html` and
+Edit `page.html` (layout) or `texts.json` (copy, it/en) and rebuild. The two drawings in `site/assets/` (`schema-*.svg`, `front-*.svg`) are
+real output of the app's engine for the sample text in `texts.json` (`code`): when that text
+changes, export them again from the app (the single-line diagram and the front view as SVG) and
+replace the files. `site/index.html` and
 `site/en/index.html` are generated and committed: never edit them by hand. The rest of `site/`
 (`assets/`, `favicon.svg`) is edited directly.
 

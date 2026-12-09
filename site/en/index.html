@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Unifilo — Write the panel, the diagram draws itself</title>
-  <meta name="description" content="A text editor for residential and commercial electrical panels: one line per device, single-line diagram and notices as you type.">
+  <title>Unifilo — Write the panel: diagram, lists and PDF come out of the text</title>
+  <meta name="description" content="A text-driven CAD for residential and commercial electrical panels: one line per device and you have the single-line diagram, front view, bill of materials, costs, labels and a PDF with your title block.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
@@ -35,9 +35,9 @@
       </a>
       <nav class="nav" aria-label="Sections">
         <a href="#offer" data-offer hidden>Offer</a>
+        <a href="#outputs">What you get</a>
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
-        <a href="#soon">Coming next</a>
         <a href="#contact">Contact</a>
       </nav>
       <p class="lang"><a href="../" hreflang="it" lang="it">IT</a><strong>EN</strong></p>
@@ -53,7 +53,7 @@
       <div class="wrap">
         <p class="eyebrow">Q1.1 mcb 1P+N C16 -&gt; &quot;Kitchen sockets&quot;</p>
         <h1 id="claim" data-claims="[&quot;Write the panel. &lt;em&gt;The diagram draws itself.&lt;/em&gt;&quot;, &quot;The panel, &lt;em&gt;one line at a time.&lt;/em&gt;&quot;, &quot;From text &lt;em&gt;to single-line diagram.&lt;/em&gt;&quot;, &quot;Less mouse, &lt;em&gt;more panels.&lt;/em&gt;&quot;]">Write the panel. <em>The diagram draws itself.</em></h1>
-        <p class="lead">Unifilo is a text editor for residential and commercial electrical panels. One line per device, indentation says what feeds what: the single-line diagram and the notices update as you type.</p>
+        <p class="lead">Unifilo is the text-driven CAD for residential and commercial electrical panels. Write one line per device: single-line diagram, front view, bill of materials, costs and a PDF with your title block come out of the text, always in step.</p>
         <p class="actions">
           <a class="button" href="#contact" data-app-link>Open the editor</a>
           <a class="button ghost" href="#contact">Write to me</a>
@@ -115,48 +115,66 @@
       </div>
     </section>
 
+    <section id="outputs">
+      <div class="wrap">
+        <h2>One text, every document of the panel</h2>
+        <p class="sub">You write them once. Change a line and they all follow.</p>
+        <div class="outputs">
+          <ul class="output-list">
+          <li><h3>Single-line diagram</h3><p>Symbols, tags, ratings, cables and loads. Redrawn at every keystroke.</p></li>
+          <li><h3>Front view</h3><p>The devices on the DIN rails in the order you write them, with the modules taken and those left free.</p></li>
+          <li><h3>Bill of materials and costs</h3><p>Devices grouped, metres of cable by section, and the total with the prices of your catalogue.</p></li>
+          <li><h3>Circuit table</h3><p>For every circuit: protection, residual device, Ib, Iz and voltage drop.</p></li>
+          <li><h3>PDF with title block</h3><p>Your firm's logo and data, customer, site, date and revision on every sheet.</p></li>
+          <li><h3>Panel labels</h3><p>Strips sized to the modules, with tag and circuit name. Print, cut, slide in.</p></li>
+          </ul>
+          <div class="card">
+            <p class="card-head"><i></i><i></i><i></i><span>front view</span></p>
+            <div class="sheet">
+              <img src="../assets/front-en.svg" width="476" height="342" alt="Front view with the devices laid on two DIN rails, made from the same text" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="how">
       <div class="wrap">
-        <h2>From text to diagram in three moves</h2>
+        <h2>From text to document in three moves</h2>
         <p class="sub">No symbols to drag, no lines to straighten.</p>
         <ol class="steps">
-          <li><b>1</b><h3>Write</h3><p>Tag, type, data: “Q1 rccb 2P 40A 30mA”. In English or Italian, even mixed.</p></li>
-          <li><b>2</b><h3>Look</h3><p>The single-line diagram redraws at every keystroke. Click a device to jump back to its line.</p></li>
-          <li><b>3</b><h3>Export</h3><p>Download the diagram as SVG, black on white, ready to print or to bring into your CAD.</p></li>
+          <li><b>1</b><h3>Write</h3><p>Tag, type, data: "Q1 rccb 2P 40A 30mA". In English or Italian, even mixed. Indentation says what feeds what.</p></li>
+          <li><b>2</b><h3>Check</h3><p>Notices follow you as you type: missing protections, thin cables, voltage drop, unbalanced phases, full rails.</p></li>
+          <li><b>3</b><h3>Deliver</h3><p>A PDF with your title block, a link for the customer, labels for the panel, DXF for the CAD.</p></li>
         </ol>
       </div>
     </section>
 
     <section id="features">
       <div class="wrap">
-        <h2>Made for people who wire panels</h2>
-        <p class="sub">Residential and commercial installations, single-phase and three-phase.</p>
-        <ul class="features">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M8 18h12"/></svg><h3>A language you can read</h3><p>mcb, rccb, rcbo, switch, spd. Or mt, diff, mtd: the Italian words work the same.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M5 21v-6h14v6M12 9v6"/></svg><h3>A diagram that keeps up</h3><p>The drawing comes from the text: it cannot fall behind what you wrote.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 20h18zM12 10v5M12 17.5v.5"/></svg><h3>Notices as you type</h3><p>Cable too thin for its breaker, voltage drop, a circuit with no residual protection, modules that do not fit the rails.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17v.5M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18"/></svg><h3>Help where you write</h3><p>Hover a word to see what it is. F1 opens the guide, Ctrl K the commands.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9"/></svg><h3>Light and dark theme</h3><p>It follows your system or your choice. The exported diagram stays black on white.</p></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3>The project is plain text</h3><p>Copy it, compare it, paste it into an email. No closed format.</p></li>
+        <h2>Made for those who wire the panels</h2>
+        <p class="sub">Residential and commercial installations, single-phase and three-phase, from the flat's consumer unit to the main board with its sub-boards.</p>
+        <ul class="groups">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M8 18h12"/></svg><h3>Write</h3><ul><li>A panel builder's words: mcb, rccb, rcbo, switch, spd. The Italian ones work just the same.</li><li>Inline help, suggestions and a command menu always a keystroke away.</li><li>Blocks of lines to reuse and templates to start from: the typical flat is written once.</li><li>Several panels in one text: the main board feeds the sub-boards and the powers add up by themselves.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M5 21v-6h14v6M12 9v6"/></svg><h3>Draw</h3><ul><li>Single-line diagram and front view come from the text: they cannot fall behind.</li><li>Click a device and you are back on its line.</li><li>Three-phase: write L1, L2, L3 and see the loads phase by phase.</li><li>Export as SVG for print and as DXF for the CAD.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg><h3>Count</h3><ul><li>Your own catalogue of articles, typed in or pasted from a spreadsheet.</li><li>Write art:CODE on the line: the bill of materials shows brand and description, the front view takes the real width.</li><li>The bill of costs adds up your prices, article by article.</li><li>Lists exported as CSV for the quotation.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 20h18zM12 10v5M12 17.5v.5"/></svg><h3>Check</h3><ul><li>Notices as you type: cable too thin for its breaker, voltage drop, circuit without residual or overcurrent protection.</li><li>Load above the rating, power above the supply, breaking capacity below the short-circuit current.</li><li>Unbalanced phases and devices that do not fit the rails.</li><li>The summary of the checks goes into the document.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5 16-3.5-6.5zM11.5 13.5 20 4"/></svg><h3>Deliver</h3><ul><li>PDF on A4 sheets with a title block: you set your firm once, it goes on every document.</li><li>A read-only link: the customer sees and prints the diagram without an account, and does not see your text.</li><li>The diagram is right? You declare it compliant, with your own qualification: the document carries your statement and your name.</li></ul></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3zM3 11h18"/></svg><h3>Organise</h3><ul><li>Diagrams saved in folders: customer, site, building.</li><li>A state for each diagram: draft, to review, in production, archived.</li><li>Search in names, customers, notes and texts.</li><li>Twenty versions per diagram, to compare and take up again. A thirty-day bin.</li><li>As a team: owner, editor, reviewer. History and comments on every diagram.</li></ul></li>
         </ul>
-        <p class="caution">Unifilo’s checks are indicative: they help avoid slips while sketching the panel, they do not replace a design and its verification under IEC 60364.</p>
       </div>
     </section>
 
-    <section id="soon">
+    <section id="sign">
       <div class="wrap">
-        <h2>Coming next</h2>
-        <p class="sub">The planned work, in order.</p>
-        <ul class="soon">
-          <li>PDF with title block</li>
-          <li>Projects saved online and shared with a link</li>
-        </ul>
+        <h2>The checks help. The signature is yours.</h2>
+        <p class="caution">Unifilo's checks are indicative: they help not to forget anything while writing the panel, they replace neither the design nor the verifications under IEC 60364. When the diagram is right you declare it, with your professional qualification: from then on the document carries your statement with your name.</p>
       </div>
     </section>
 
     <section id="contact">
       <div class="wrap">
-        <h2>Want to try it on your next panel?</h2>
+        <h2>Want to use it on your next panel?</h2>
         <p class="sub">Tell me what installations you do and what you would need: I answer in person.</p>
         <div
           class="contact"
@@ -181,7 +199,7 @@
   <footer>
     <div class="wrap">
       <p>Unifilo is a project by MindContact di Luttino Roberto · VAT IT10699860010</p>
-      <p>No cookies, no tracking.</p>
+      <p>No cookies, no tracking. Fonts and images served from here.</p>
       <p><a href="#privacy-form">Privacy</a></p>
     </div>
   </footer>

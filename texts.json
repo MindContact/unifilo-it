@@ -1,11 +1,11 @@
 {
   "it": {
-    "title": "Unifilo — Scrivi il quadro, lo schema si disegna da solo",
-    "description": "Editor di testo per quadri elettrici civili e del terziario: una riga per dispositivo, schema unifilare e avvisi mentre scrivi.",
+    "title": "Unifilo — Scrivi il quadro: schema, distinta e PDF escono dal testo",
+    "description": "CAD a testo per quadri elettrici civili e del terziario: una riga per dispositivo e hai schema unifilare, fronte quadro, distinta, computo, etichette e PDF con il tuo cartiglio.",
     "nav_label": "Sezioni",
+    "nav_outputs": "Cosa ottieni",
     "nav_how": "Come funziona",
     "nav_features": "Funzioni",
-    "nav_soon": "In arrivo",
     "nav_contact": "Contatti",
     "theme_to_dark": "Passa al tema scuro",
     "theme_to_light": "Passa al tema chiaro",
@@ -21,12 +21,42 @@
       "Dal testo <em>allo schema unifilare.</em>",
       "Meno mouse, <em>più quadri.</em>"
     ],
-    "lead": "Unifilo è un editor di testo per quadri elettrici civili e del terziario. Una riga per dispositivo, il rientro dice chi alimenta chi: lo schema unifilare e gli avvisi si aggiornano mentre scrivi.",
+    "lead": "Unifilo è il CAD a testo per quadri elettrici civili e del terziario. Scrivi una riga per dispositivo: schema unifilare, fronte quadro, distinta, computo e PDF con il tuo cartiglio escono dal testo, sempre allineati.",
     "demo_text_title": "quadro-generale.txt",
     "demo_schema_title": "schema unifilare",
     "demo_alt": "Schema unifilare del quadro generale di un appartamento, generato dal testo a fianco",
     "notice_where": "riga 10",
     "notice": "Q2 (25 A) non è protetto dal sovraccarico: gli interruttori a valle sommano 32 A e a monte non c’è un magnetotermico adeguato.",
+    "front_title": "fronte quadro",
+    "front_alt": "Fronte quadro con i dispositivi disposti su due guide DIN, generato dallo stesso testo",
+    "outputs_h2": "Un testo, tutti i documenti del quadro",
+    "outputs_sub": "Li scrivi una volta sola. Cambi una riga e si aggiornano tutti.",
+    "outputs": [
+      [
+        "Schema unifilare",
+        "Simboli, sigle, tarature, cavi e carichi. Si ridisegna a ogni tasto."
+      ],
+      [
+        "Fronte quadro",
+        "I dispositivi sulle guide DIN nell’ordine in cui li scrivi, con i moduli occupati e quelli liberi."
+      ],
+      [
+        "Distinta e computo",
+        "Dispositivi raggruppati, metri di cavo per sezione, e il totale con i prezzi del tuo catalogo."
+      ],
+      [
+        "Tabella delle linee",
+        "Per ogni linea: protezione, differenziale, Ib, Iz e caduta di tensione."
+      ],
+      [
+        "PDF con cartiglio",
+        "Logo e dati della tua impresa, committente, cantiere, data e revisione su ogni foglio."
+      ],
+      [
+        "Etichette del quadro",
+        "Strisce a misura dei moduli, con sigla e nome della linea. Stampi, tagli, infili."
+      ]
+    ],
     "nav_offer": "Offerta",
     "offer_h2": "Offerta di lancio",
     "offer_sub": "Per chi arriva adesso, mentre Unifilo cresce.",
@@ -40,64 +70,89 @@
     "offer_referral_title": "{months} mesi gratis a testa",
     "offer_referral_text": "Quando ti registri ricevi un collegamento da girare ai colleghi. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi.",
     "offer_note": "I mesi gratis si contano da quando il servizio diventa a pagamento.",
-    "how_h2": "Dal testo allo schema in tre mosse",
+    "how_h2": "Dal testo al documento in tre mosse",
     "how_sub": "Niente simboli da trascinare, niente linee da raddrizzare.",
     "steps": [
       [
         "Scrivi",
-        "Sigla, tipo, dati: «Q1 diff 2P 40A 30mA». In italiano o in inglese, anche mescolati."
+        "Sigla, tipo, dati: «Q1 diff 2P 40A 30mA». In italiano o in inglese, anche mescolati. Il rientro dice chi alimenta chi."
       ],
       [
-        "Guarda",
-        "Lo schema unifilare si ridisegna a ogni tasto. Clicca un dispositivo per tornare alla sua riga."
+        "Controlla",
+        "Gli avvisi ti seguono mentre scrivi: protezioni mancanti, cavi sottili, caduta di tensione, fasi sbilanciate, guide piene."
       ],
       [
-        "Esporta",
-        "Scarica lo schema in SVG, nero su bianco, pronto per la stampa o per il tuo CAD."
+        "Consegna",
+        "PDF con il tuo cartiglio, collegamento per il cliente, etichette per il quadro, DXF per il CAD."
       ]
     ],
     "features_h2": "Fatto per chi i quadri li cabla",
-    "features_sub": "Impianti civili e del terziario, monofase e trifase.",
-    "features": [
+    "features_sub": "Impianti civili e del terziario, monofase e trifase, dal quadretto d’appartamento al generale con i suoi sottoquadri.",
+    "groups": [
       [
         "text",
-        "Un linguaggio che si legge",
-        "mt, diff, mtd, sezionatore, spd. Oppure mcb, rccb, rcbo: le parole inglesi valgono uguale."
+        "Scrivi",
+        [
+          "Parole da quadrista: mt, diff, mtd, sezionatore, spd. Quelle inglesi valgono uguale.",
+          "Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.",
+          "Blocchi di righe da riusare e modelli da cui partire: l’appartamento tipo lo scrivi una volta.",
+          "Più quadri nello stesso testo: il generale alimenta i sottoquadri e le potenze risalgono da sole."
+        ]
       ],
       [
         "tree",
-        "Schema sempre allineato",
-        "Il disegno nasce dal testo: non può restare indietro rispetto a quello che hai scritto."
-      ],
-      [
-        "alert",
-        "Avvisi mentre scrivi",
-        "Cavo sottile per l’interruttore, caduta di tensione, linea senza differenziale, moduli che non stanno sulle guide."
-      ],
-      [
-        "help",
-        "Guida in linea",
-        "Passa il mouse su una parola per sapere cos’è. F1 apre la guida, Ctrl K i comandi."
-      ],
-      [
-        "theme",
-        "Tema chiaro e scuro",
-        "Segue il sistema o lo scegli tu. Lo schema esportato resta nero su bianco."
+        "Disegna",
+        [
+          "Schema unifilare e fronte quadro nascono dal testo: non possono restare indietro.",
+          "Clicchi un dispositivo e torni alla sua riga.",
+          "Trifase: scrivi L1, L2, L3 e vedi i carichi fase per fase.",
+          "Esporti in SVG per la stampa e in DXF per il CAD."
+        ]
       ],
       [
         "file",
-        "Il progetto è testo semplice",
-        "Si copia, si confronta, si incolla in una mail. Nessun formato chiuso."
+        "Conta",
+        [
+          "Il tuo catalogo articoli, scritto a mano o incollato da un foglio di calcolo.",
+          "Scrivi art:CODICE sulla riga: la distinta mostra marca e descrizione, il fronte prende la larghezza vera.",
+          "Il computo somma i tuoi prezzi, articolo per articolo.",
+          "Liste esportabili in CSV per il preventivo."
+        ]
+      ],
+      [
+        "alert",
+        "Verifica",
+        [
+          "Avvisi mentre scrivi: cavo sottile per l’interruttore, caduta di tensione, linea senza differenziale o senza magnetotermico.",
+          "Carico oltre la taglia, potenza oltre la fornitura, potere di interruzione sotto la corrente di cortocircuito.",
+          "Fasi sbilanciate e dispositivi che non stanno sulle guide.",
+          "Il riepilogo delle verifiche entra nel documento."
+        ]
+      ],
+      [
+        "send",
+        "Consegna",
+        [
+          "PDF su fogli A4 con cartiglio: la tua impresa la imposti una volta, finisce su ogni documento.",
+          "Collegamento in sola lettura: il cliente vede e stampa lo schema senza account, e non vede il tuo testo.",
+          "Lo schema è a posto? Lo dichiari a norma tu, con la tua abilitazione: il documento porta la tua dichiarazione e il tuo nome."
+        ]
+      ],
+      [
+        "folder",
+        "Organizza",
+        [
+          "Schemi salvati in cartelle: cliente, cantiere, edificio.",
+          "Uno stato per ogni schema: bozza, da revisionare, in produzione, archiviato.",
+          "Ricerca in nomi, committenti, note e testi.",
+          "Venti versioni per schema, da confrontare e riprendere. Cestino di trenta giorni.",
+          "In squadra: titolare, redattore, revisore. Storia e commenti su ogni schema."
+        ]
       ]
     ],
-    "caution": "Le verifiche di Unifilo sono indicative: aiutano a non sbagliare mentre si abbozza il quadro, non sostituiscono il progetto e le verifiche secondo la norma CEI 64-8.",
-    "soon_h2": "In arrivo",
-    "soon_sub": "Il lavoro in programma, in ordine.",
-    "soon": [
-      "PDF con cartiglio",
-      "Progetti salvati online e condivisi con un link"
-    ],
-    "contact_h2": "Vuoi provarlo sul tuo prossimo quadro?",
+    "sign_h2": "Le verifiche aiutano. La firma è tua.",
+    "caution": "Le verifiche di Unifilo sono indicative: aiutano a non dimenticare nulla mentre si scrive il quadro, non sostituiscono il progetto e le verifiche secondo la norma CEI 64-8. Quando lo schema è a posto lo dichiari tu, con la tua abilitazione professionale: da lì il documento riporta la tua dichiarazione con il tuo nome.",
+    "contact_h2": "Vuoi usarlo sul tuo prossimo quadro?",
     "contact_sub": "Scrivimi che impianti fai e cosa ti servirebbe: rispondo di persona.",
     "label_name": "Come ti chiami",
     "label_email": "La tua e-mail",
@@ -105,16 +160,16 @@
     "label_button": "Manda",
     "noscript": "Il modulo di contatto richiede JavaScript.",
     "footer_owner": "Unifilo è un progetto MindContact di Luttino Roberto · P.IVA 10699860010",
-    "footer_tracking": "Nessun cookie né tracciamento.",
+    "footer_tracking": "Nessun cookie né tracciamento. Caratteri e immagini serviti da qui.",
     "code": "# Appartamento, 6 kW monofase\nquadro QG \"Quadro generale\" 230V 1F+N 6kW TT 4.5kA\nguide 2x12\n\nQ0 mt 2P C32 4.5kA \"Generale\"\n  Q1 diff 2P 40A 30mA A\n    Q1.1 mt 1P+N C16 4.5kA -> \"Prese cucina\" 2.5mm 18m 2000W\n    Q1.2 mt 1P+N C16 4.5kA -> \"Prese zona giorno\" 2.5mm 22m 1500W\n    Q1.3 mt 1P+N C10 4.5kA -> \"Luci\" 1.5mm 25m 400W\n  Q2 diff 2P 25A 30mA F\n    Q2.1 mt 1P+N C16 4.5kA -> \"Lavatrice\" 2.5mm 12m 2200W\n    Q2.2 mt 1P+N C16 4.5kA -> \"Forno\" 2.5mm 9m 2500W\n  Q3 mtd 1P+N C10 30mA A 4.5kA -> \"Caldaia\" 1.5mm 15m 150W"
   },
   "en": {
-    "title": "Unifilo — Write the panel, the diagram draws itself",
-    "description": "A text editor for residential and commercial electrical panels: one line per device, single-line diagram and notices as you type.",
+    "title": "Unifilo — Write the panel: diagram, lists and PDF come out of the text",
+    "description": "A text-driven CAD for residential and commercial electrical panels: one line per device and you have the single-line diagram, front view, bill of materials, costs, labels and a PDF with your title block.",
     "nav_label": "Sections",
+    "nav_outputs": "What you get",
     "nav_how": "How it works",
     "nav_features": "Features",
-    "nav_soon": "Coming next",
     "nav_contact": "Contact",
     "theme_to_dark": "Switch to dark theme",
     "theme_to_light": "Switch to light theme",
@@ -130,12 +185,42 @@
       "From text <em>to single-line diagram.</em>",
       "Less mouse, <em>more panels.</em>"
     ],
-    "lead": "Unifilo is a text editor for residential and commercial electrical panels. One line per device, indentation says what feeds what: the single-line diagram and the notices update as you type.",
+    "lead": "Unifilo is the text-driven CAD for residential and commercial electrical panels. Write one line per device: single-line diagram, front view, bill of materials, costs and a PDF with your title block come out of the text, always in step.",
     "demo_text_title": "main-board.txt",
     "demo_schema_title": "single-line diagram",
     "demo_alt": "Single-line diagram of the main board of a flat, generated from the text beside it",
     "notice_where": "line 10",
     "notice": "Q2 (25 A) is not protected against overload: downstream breakers add up to 32 A and no suitable breaker is upstream.",
+    "front_title": "front view",
+    "front_alt": "Front view with the devices laid on two DIN rails, made from the same text",
+    "outputs_h2": "One text, every document of the panel",
+    "outputs_sub": "You write them once. Change a line and they all follow.",
+    "outputs": [
+      [
+        "Single-line diagram",
+        "Symbols, tags, ratings, cables and loads. Redrawn at every keystroke."
+      ],
+      [
+        "Front view",
+        "The devices on the DIN rails in the order you write them, with the modules taken and those left free."
+      ],
+      [
+        "Bill of materials and costs",
+        "Devices grouped, metres of cable by section, and the total with the prices of your catalogue."
+      ],
+      [
+        "Circuit table",
+        "For every circuit: protection, residual device, Ib, Iz and voltage drop."
+      ],
+      [
+        "PDF with title block",
+        "Your firm's logo and data, customer, site, date and revision on every sheet."
+      ],
+      [
+        "Panel labels",
+        "Strips sized to the modules, with tag and circuit name. Print, cut, slide in."
+      ]
+    ],
     "nav_offer": "Offer",
     "offer_h2": "Launch offer",
     "offer_sub": "For those who join now, while Unifilo grows.",
@@ -149,64 +234,89 @@
     "offer_referral_title": "{months} months free each",
     "offer_referral_text": "When you sign up you get a link to pass on to colleagues. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months.",
     "offer_note": "The free months count from when the service becomes a paid one.",
-    "how_h2": "From text to diagram in three moves",
+    "how_h2": "From text to document in three moves",
     "how_sub": "No symbols to drag, no lines to straighten.",
     "steps": [
       [
         "Write",
-        "Tag, type, data: “Q1 rccb 2P 40A 30mA”. In English or Italian, even mixed."
+        "Tag, type, data: \"Q1 rccb 2P 40A 30mA\". In English or Italian, even mixed. Indentation says what feeds what."
       ],
       [
-        "Look",
-        "The single-line diagram redraws at every keystroke. Click a device to jump back to its line."
+        "Check",
+        "Notices follow you as you type: missing protections, thin cables, voltage drop, unbalanced phases, full rails."
       ],
       [
-        "Export",
-        "Download the diagram as SVG, black on white, ready to print or to bring into your CAD."
+        "Deliver",
+        "A PDF with your title block, a link for the customer, labels for the panel, DXF for the CAD."
       ]
     ],
-    "features_h2": "Made for people who wire panels",
-    "features_sub": "Residential and commercial installations, single-phase and three-phase.",
-    "features": [
+    "features_h2": "Made for those who wire the panels",
+    "features_sub": "Residential and commercial installations, single-phase and three-phase, from the flat's consumer unit to the main board with its sub-boards.",
+    "groups": [
       [
         "text",
-        "A language you can read",
-        "mcb, rccb, rcbo, switch, spd. Or mt, diff, mtd: the Italian words work the same."
+        "Write",
+        [
+          "A panel builder's words: mcb, rccb, rcbo, switch, spd. The Italian ones work just the same.",
+          "Inline help, suggestions and a command menu always a keystroke away.",
+          "Blocks of lines to reuse and templates to start from: the typical flat is written once.",
+          "Several panels in one text: the main board feeds the sub-boards and the powers add up by themselves."
+        ]
       ],
       [
         "tree",
-        "A diagram that keeps up",
-        "The drawing comes from the text: it cannot fall behind what you wrote."
-      ],
-      [
-        "alert",
-        "Notices as you type",
-        "Cable too thin for its breaker, voltage drop, a circuit with no residual protection, modules that do not fit the rails."
-      ],
-      [
-        "help",
-        "Help where you write",
-        "Hover a word to see what it is. F1 opens the guide, Ctrl K the commands."
-      ],
-      [
-        "theme",
-        "Light and dark theme",
-        "It follows your system or your choice. The exported diagram stays black on white."
+        "Draw",
+        [
+          "Single-line diagram and front view come from the text: they cannot fall behind.",
+          "Click a device and you are back on its line.",
+          "Three-phase: write L1, L2, L3 and see the loads phase by phase.",
+          "Export as SVG for print and as DXF for the CAD."
+        ]
       ],
       [
         "file",
-        "The project is plain text",
-        "Copy it, compare it, paste it into an email. No closed format."
+        "Count",
+        [
+          "Your own catalogue of articles, typed in or pasted from a spreadsheet.",
+          "Write art:CODE on the line: the bill of materials shows brand and description, the front view takes the real width.",
+          "The bill of costs adds up your prices, article by article.",
+          "Lists exported as CSV for the quotation."
+        ]
+      ],
+      [
+        "alert",
+        "Check",
+        [
+          "Notices as you type: cable too thin for its breaker, voltage drop, circuit without residual or overcurrent protection.",
+          "Load above the rating, power above the supply, breaking capacity below the short-circuit current.",
+          "Unbalanced phases and devices that do not fit the rails.",
+          "The summary of the checks goes into the document."
+        ]
+      ],
+      [
+        "send",
+        "Deliver",
+        [
+          "PDF on A4 sheets with a title block: you set your firm once, it goes on every document.",
+          "A read-only link: the customer sees and prints the diagram without an account, and does not see your text.",
+          "The diagram is right? You declare it compliant, with your own qualification: the document carries your statement and your name."
+        ]
+      ],
+      [
+        "folder",
+        "Organise",
+        [
+          "Diagrams saved in folders: customer, site, building.",
+          "A state for each diagram: draft, to review, in production, archived.",
+          "Search in names, customers, notes and texts.",
+          "Twenty versions per diagram, to compare and take up again. A thirty-day bin.",
+          "As a team: owner, editor, reviewer. History and comments on every diagram."
+        ]
       ]
     ],
-    "caution": "Unifilo’s checks are indicative: they help avoid slips while sketching the panel, they do not replace a design and its verification under IEC 60364.",
-    "soon_h2": "Coming next",
-    "soon_sub": "The planned work, in order.",
-    "soon": [
-      "PDF with title block",
-      "Projects saved online and shared with a link"
-    ],
-    "contact_h2": "Want to try it on your next panel?",
+    "sign_h2": "The checks help. The signature is yours.",
+    "caution": "Unifilo's checks are indicative: they help not to forget anything while writing the panel, they replace neither the design nor the verifications under IEC 60364. When the diagram is right you declare it, with your professional qualification: from then on the document carries your statement with your name.",
+    "contact_h2": "Want to use it on your next panel?",
     "contact_sub": "Tell me what installations you do and what you would need: I answer in person.",
     "label_name": "Your name",
     "label_email": "Your email",
@@ -214,7 +324,7 @@
     "label_button": "Send",
     "noscript": "The contact form needs JavaScript.",
     "footer_owner": "Unifilo is a project by MindContact di Luttino Roberto · VAT IT10699860010",
-    "footer_tracking": "No cookies, no tracking.",
+    "footer_tracking": "No cookies, no tracking. Fonts and images served from here.",
     "code": "# Flat, 6 kW single-phase\npanel MB \"Main board\" 230V 1P+N 6kW TT 4.5kA\nrails 2x12\n\nQ0 mcb 2P C32 4.5kA \"Main\"\n  Q1 rccb 2P 40A 30mA A\n    Q1.1 mcb 1P+N C16 4.5kA -> \"Kitchen sockets\" 2.5mm 18m 2000W\n    Q1.2 mcb 1P+N C16 4.5kA -> \"Living sockets\" 2.5mm 22m 1500W\n    Q1.3 mcb 1P+N C10 4.5kA -> \"Lights\" 1.5mm 25m 400W\n  Q2 rccb 2P 25A 30mA F\n    Q2.1 mcb 1P+N C16 4.5kA -> \"Washing machine\" 2.5mm 12m 2200W\n    Q2.2 mcb 1P+N C16 4.5kA -> \"Oven\" 2.5mm 9m 2500W\n  Q3 rcbo 1P+N C10 30mA A 4.5kA -> \"Boiler\" 1.5mm 15m 150W"
   }
 }
