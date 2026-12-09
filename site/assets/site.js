@@ -33,9 +33,9 @@ toggle.addEventListener('click', () => {
 const claim = document.getElementById('claim');
 const claims = JSON.parse(claim?.dataset.claims ?? '[]');
 if (claims.length > 1) {
-  const HOLD_MS = 6000; // time a claim stays readable
-  const STEP_MS = 45; // one frame of the effect
-  const SETTLE_EVERY = 2; // frames between one letter settling and the next
+  const HOLD_MS = 8000; // time a claim stays readable
+  const STEP_MS = 60; // one frame of the effect
+  const SETTLE_EVERY = 3; // frames between one letter settling and the next
   const GLYPHS = 'ABCDEFGHKLMNPQRSTUVXYZ0123456789<>/|[]#+=-';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const glyph = () => `<span class="g">${GLYPHS[Math.floor(Math.random() * GLYPHS.length)].replace('<', '&lt;')}</span>`;
@@ -75,7 +75,7 @@ if (claims.length > 1) {
     if (!reduce) {
       let left = out.length;
       await animate(() => {
-        left -= 2;
+        left -= 1;
         claim.innerHTML = frame(out, 0, Math.max(left, 0));
         return left <= 0;
       });
