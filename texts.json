@@ -159,7 +159,40 @@
     "noscript": "Il modulo di contatto richiede JavaScript.",
     "footer_owner": "Unifilo è un progetto MindContact di Luttino Roberto · P.IVA 10699860010",
     "footer_tracking": "Nessun cookie né tracciamento. Caratteri e immagini serviti da qui.",
-    "code": "# Appartamento, 6 kW monofase\nquadro QG \"Quadro generale\" 230V 1F+N 6kW TT 4.5kA\nguide 2x12\n\nQ0 mt 2P C32 4.5kA \"Generale\"\n  Q1 diff 2P 40A 30mA A\n    Q1.1 mt 1P+N C16 4.5kA -> \"Prese cucina\" 2.5mm 18m 2000W\n    Q1.2 mt 1P+N C16 4.5kA -> \"Prese zona giorno\" 2.5mm 22m 1500W\n    Q1.3 mt 1P+N C10 4.5kA -> \"Luci\" 1.5mm 25m 400W\n  Q2 diff 2P 25A 30mA F\n    Q2.1 mt 1P+N C16 4.5kA -> \"Lavatrice\" 2.5mm 12m 2200W\n    Q2.2 mt 1P+N C16 4.5kA -> \"Forno\" 2.5mm 9m 2500W\n  Q3 mtd 1P+N C10 30mA A 4.5kA -> \"Caldaia\" 1.5mm 15m 150W"
+    "code": "# Appartamento, 6 kW monofase\nquadro QG \"Quadro generale\" 230V 1F+N 6kW TT 4.5kA\nguide 2x12\n\nQ0 mt 2P C32 4.5kA \"Generale\"\n  Q1 diff 2P 40A 30mA A\n    Q1.1 mt 1P+N C16 4.5kA -> \"Prese cucina\" 2.5mm 18m 2000W\n    Q1.2 mt 1P+N C16 4.5kA -> \"Prese zona giorno\" 2.5mm 22m 1500W\n    Q1.3 mt 1P+N C10 4.5kA -> \"Luci\" 1.5mm 25m 400W\n  Q2 diff 2P 25A 30mA F\n    Q2.1 mt 1P+N C16 4.5kA -> \"Lavatrice\" 2.5mm 12m 2200W\n    Q2.2 mt 1P+N C16 4.5kA -> \"Forno\" 2.5mm 9m 2500W\n  Q3 mtd 1P+N C10 30mA A 4.5kA -> \"Caldaia\" 1.5mm 15m 150W",
+    "faq_h2": "Domande frequenti",
+    "faq": [
+      [
+        "Che cos’è Unifilo?",
+        "Unifilo è un CAD a testo per quadri elettrici civili e del terziario. Descrivi il quadro una riga per dispositivo e dal testo escono lo schema unifilare, il fronte quadro, la distinta con il computo, la tabella delle linee, le etichette e il PDF con il tuo cartiglio."
+      ],
+      [
+        "Per chi è pensato?",
+        "Per installatori, quadristi, progettisti e tecnici che documentano quadri monofase e trifase, dal quadretto d’appartamento al generale con i suoi sottoquadri."
+      ],
+      [
+        "Unifilo certifica che il quadro è a norma?",
+        "No. Le verifiche di Unifilo sono indicative e non sostituiscono il progetto né le verifiche secondo la norma CEI 64-8. Che uno schema è a norma lo dichiara il professionista, con la propria abilitazione: il documento riporta la sua dichiarazione e il suo nome."
+      ],
+      [
+        "Devo installare qualcosa?",
+        "No. Unifilo si usa dal browser, su computer e tablet, con il proprio account. Chi vuole può installarlo come app dal browser."
+      ],
+      [
+        "In quali formati posso esportare?",
+        "PDF su fogli A4 con cartiglio, SVG e DXF per i disegni, CSV per distinta, computo e tabella delle linee, più le etichette da stampare a misura dei moduli."
+      ],
+      [
+        "Il cliente deve registrarsi per vedere lo schema?",
+        "No. Gli mandi un collegamento in sola lettura: vede e stampa lo schema senza account, e non vede il tuo testo."
+      ],
+      [
+        "Dove stanno i miei dati?",
+        "Su server in Italia. I testi dei quadri restano tuoi: li esporti e li cancelli quando vuoi. Il sito e l’app non usano cookie di tracciamento né statistiche di terzi."
+      ]
+    ],
+    "og_alt": "Unifilo: il testo di un quadro elettrico e lo schema unifilare che ne esce",
+    "about": "Unifilo è un CAD a testo per quadri elettrici civili e del terziario: si descrive il quadro una riga per dispositivo e dal testo escono schema unifilare, fronte quadro, distinta con computo, tabella delle linee, etichette e PDF con cartiglio."
   },
   "en": {
     "title": "Unifilo — Write the panel: diagram, lists and PDF come out of the text",
@@ -321,6 +354,39 @@
     "noscript": "The contact form needs JavaScript.",
     "footer_owner": "Unifilo is a project by MindContact di Luttino Roberto · VAT IT10699860010",
     "footer_tracking": "No cookies, no tracking. Fonts and images served from here.",
-    "code": "# Flat, 6 kW single-phase\npanel MB \"Main board\" 230V 1P+N 6kW TT 4.5kA\nrails 2x12\n\nQ0 mcb 2P C32 4.5kA \"Main\"\n  Q1 rccb 2P 40A 30mA A\n    Q1.1 mcb 1P+N C16 4.5kA -> \"Kitchen sockets\" 2.5mm 18m 2000W\n    Q1.2 mcb 1P+N C16 4.5kA -> \"Living sockets\" 2.5mm 22m 1500W\n    Q1.3 mcb 1P+N C10 4.5kA -> \"Lights\" 1.5mm 25m 400W\n  Q2 rccb 2P 25A 30mA F\n    Q2.1 mcb 1P+N C16 4.5kA -> \"Washing machine\" 2.5mm 12m 2200W\n    Q2.2 mcb 1P+N C16 4.5kA -> \"Oven\" 2.5mm 9m 2500W\n  Q3 rcbo 1P+N C10 30mA A 4.5kA -> \"Boiler\" 1.5mm 15m 150W"
+    "code": "# Flat, 6 kW single-phase\npanel MB \"Main board\" 230V 1P+N 6kW TT 4.5kA\nrails 2x12\n\nQ0 mcb 2P C32 4.5kA \"Main\"\n  Q1 rccb 2P 40A 30mA A\n    Q1.1 mcb 1P+N C16 4.5kA -> \"Kitchen sockets\" 2.5mm 18m 2000W\n    Q1.2 mcb 1P+N C16 4.5kA -> \"Living sockets\" 2.5mm 22m 1500W\n    Q1.3 mcb 1P+N C10 4.5kA -> \"Lights\" 1.5mm 25m 400W\n  Q2 rccb 2P 25A 30mA F\n    Q2.1 mcb 1P+N C16 4.5kA -> \"Washing machine\" 2.5mm 12m 2200W\n    Q2.2 mcb 1P+N C16 4.5kA -> \"Oven\" 2.5mm 9m 2500W\n  Q3 rcbo 1P+N C10 30mA A 4.5kA -> \"Boiler\" 1.5mm 15m 150W",
+    "faq_h2": "Frequently asked questions",
+    "faq": [
+      [
+        "What is Unifilo?",
+        "Unifilo is a text-driven CAD for residential and commercial electrical panels. You describe the panel one line per device and the text gives you the single-line diagram, the front view, the bill of materials with costs, the circuit table, the labels and a PDF with your title block."
+      ],
+      [
+        "Who is it for?",
+        "Installers, panel builders, designers and technicians who document single-phase and three-phase panels, from the flat's consumer unit to the main board with its sub-boards."
+      ],
+      [
+        "Does Unifilo certify that a panel complies with the standards?",
+        "No. Unifilo's checks are indicative and replace neither the design nor the verifications required by IEC 60364 / CEI 64-8. That a diagram is compliant is declared by the professional, under their own qualification: the document carries their statement and their name."
+      ],
+      [
+        "Do I have to install anything?",
+        "No. Unifilo runs in the browser, on computers and tablets, with your own account. If you like, you can install it as an app from the browser."
+      ],
+      [
+        "Which formats can I export?",
+        "PDF on A4 sheets with a title block, SVG and DXF for the drawings, CSV for the bill of materials, costs and circuit table, plus labels to print at the size of the modules."
+      ],
+      [
+        "Does my customer need an account to see the diagram?",
+        "No. You send a read-only link: they see and print the diagram without an account, and do not see your text."
+      ],
+      [
+        "Where is my data?",
+        "On servers in Italy. The panel texts stay yours: you export and delete them whenever you want. The site and the app use no tracking cookies and no third-party analytics."
+      ]
+    ],
+    "og_alt": "Unifilo: the text of an electrical panel and the single-line diagram that comes out of it",
+    "about": "Unifilo is a text-driven CAD for residential and commercial electrical panels: you describe the panel one line per device and the text gives the single-line diagram, front view, bill of materials with costs, circuit table, labels and a PDF with a title block."
   }
 }

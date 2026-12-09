@@ -4,6 +4,25 @@
   <meta charset="utf-8">
   <title>{{title}}</title>
   <meta name="description" content="{{description}}">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="{{url}}">
+  <link rel="alternate" hreflang="it" href="{{url_it}}">
+  <link rel="alternate" hreflang="en" href="{{url_en}}">
+  <link rel="alternate" hreflang="x-default" href="{{url_it}}">
+  <meta property="og:site_name" content="{{name}}">
+  <meta property="og:locale" content="{{og_locale}}">
+  <meta property="og:locale:alternate" content="{{og_locale_other}}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{og_alt}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{{schema}}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0b1017" media="(prefers-color-scheme: dark)">
@@ -146,6 +165,15 @@
       <div class="wrap">
         <h2>{{sign_h2}}</h2>
         <p class="caution">{{caution}}</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>{{faq_h2}}</h2>
+        <div class="faq">
+{{faq}}
+        </div>
       </div>
     </section>
 

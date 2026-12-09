@@ -753,6 +753,30 @@ dialog button {
   object-position: center top;
 }
 
+/* Questions and answers: closed at first, all in the page for who searches. */
+.faq {
+  display: grid;
+  gap: 0.6rem;
+  max-width: 46rem;
+}
+
+.faq details {
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.faq summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.faq p {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+}
+
 /* The features, by what one does with them. */
 .groups {
   display: grid;
