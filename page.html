@@ -111,10 +111,10 @@
           <ul class="output-list">
 {{outputs}}
           </ul>
-          <div class="card">
-            <p class="card-head"><i></i><i></i><i></i><span>{{front_title}}</span></p>
+          <div class="card output-view" aria-live="polite">
+            <p class="card-head"><i></i><i></i><i></i><span data-output-title>{{output_title}}</span></p>
             <div class="sheet">
-              <img src="{{base}}assets/front-{{lang}}.svg" width="{{front_width}}" height="{{front_height}}" alt="{{front_alt}}" loading="lazy">
+{{output_images}}
             </div>
           </div>
         </div>

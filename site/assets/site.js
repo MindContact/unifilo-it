@@ -45,6 +45,20 @@ if (api) {
     .catch(() => undefined);
 }
 
+// "What you get": pointing at a document of the list, or reaching it with the
+// keyboard, shows its picture beside. A tap does the same on a touch screen.
+const outputs = [...document.querySelectorAll('[data-output]')];
+const pictures = [...document.querySelectorAll('[data-output-image]')];
+const pictureTitle = document.querySelector('[data-output-title]');
+const showOutput = (button) => {
+  for (const other of outputs) other.setAttribute('aria-pressed', String(other === button));
+  for (const picture of pictures) picture.hidden = picture.dataset.outputImage !== button.dataset.output;
+  pictureTitle.textContent = button.querySelector('h3').textContent;
+};
+for (const button of outputs) {
+  for (const event of ['pointerenter', 'focus', 'click']) button.addEventListener(event, () => showOutput(button));
+}
+
 const root = document.documentElement;
 const toggle = document.getElementById('theme-toggle');
 const label = () => (root.dataset.theme === 'dark' ? toggle.dataset.toLight : toggle.dataset.toDark);

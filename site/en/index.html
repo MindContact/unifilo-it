@@ -121,17 +121,22 @@
         <p class="sub">You write them once. Change a line and they all follow.</p>
         <div class="outputs">
           <ul class="output-list">
-          <li><h3>Single-line diagram</h3><p>Symbols, tags, ratings, cables and loads. Redrawn at every keystroke.</p></li>
-          <li><h3>Front view</h3><p>The devices on the DIN rails in the order you write them, with the modules taken and those left free.</p></li>
-          <li><h3>Bill of materials and costs</h3><p>Devices grouped, metres of cable by section, and the total with the prices of your catalogue.</p></li>
-          <li><h3>Circuit table</h3><p>For every circuit: protection, residual device, Ib, Iz and voltage drop.</p></li>
-          <li><h3>PDF with title block</h3><p>Your firm's logo and data, customer, site, date and revision on every sheet.</p></li>
-          <li><h3>Panel labels</h3><p>Strips sized to the modules, with tag and circuit name. Print, cut, slide in.</p></li>
+          <li><button type="button" data-output="0" aria-pressed="true"><h3>Single-line diagram</h3><p>Symbols, tags, ratings, cables and loads. Redrawn at every keystroke.</p></button></li>
+          <li><button type="button" data-output="1" aria-pressed="false"><h3>Front view</h3><p>The devices on the DIN rails in the order you write them, with the modules taken and those left free.</p></button></li>
+          <li><button type="button" data-output="2" aria-pressed="false"><h3>Bill of materials and costs</h3><p>Devices grouped, metres of cable by section, and the total with the prices of your catalogue.</p></button></li>
+          <li><button type="button" data-output="3" aria-pressed="false"><h3>Circuit table</h3><p>For every circuit: protection, residual device, Ib, Iz and voltage drop.</p></button></li>
+          <li><button type="button" data-output="4" aria-pressed="false"><h3>PDF with title block</h3><p>Your firm's logo and data, customer, site, date and revision on every sheet.</p></button></li>
+          <li><button type="button" data-output="5" aria-pressed="false"><h3>Panel labels</h3><p>Strips sized to the modules, with tag and circuit name. Print, cut, slide in.</p></button></li>
           </ul>
-          <div class="card">
-            <p class="card-head"><i></i><i></i><i></i><span>front view</span></p>
+          <div class="card output-view" aria-live="polite">
+            <p class="card-head"><i></i><i></i><i></i><span data-output-title>Single-line diagram</span></p>
             <div class="sheet">
-              <img src="../assets/front-en.svg" width="476" height="342" alt="Front view with the devices laid on two DIN rails, made from the same text" loading="lazy">
+              <img data-output-image="0" src="../assets/schema-en.svg" width="860" height="552" alt="" loading="lazy">
+              <img data-output-image="1" src="../assets/front-en.svg" width="476" height="342" alt="" loading="lazy" hidden>
+              <img data-output-image="2" src="../assets/shot-materials-en.png" width="1619" height="930" alt="" loading="lazy" hidden>
+              <img data-output-image="3" src="../assets/shot-circuits-en.png" width="1619" height="388" alt="" loading="lazy" hidden>
+              <img data-output-image="4" src="../assets/shot-pdf-en.png" width="1571" height="1077" alt="" loading="lazy" hidden>
+              <img data-output-image="5" src="../assets/shot-labels-en.png" width="1643" height="412" alt="" loading="lazy" hidden>
             </div>
           </div>
         </div>

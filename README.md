@@ -21,10 +21,12 @@ scripts/test.sh -u     # same, accepting the regenerated pages
 python3 -m http.server -d site 4311   # preview at http://localhost:4311
 ```
 
-Edit `page.html` (layout) or `texts.json` (copy, it/en) and rebuild. The two drawings in `site/assets/` (`schema-*.svg`, `front-*.svg`) are
-real output of the app's engine for the sample text in `texts.json` (`code`): when that text
-changes, export them again from the app (the single-line diagram and the front view as SVG) and
-replace the files. `site/index.html` and
+Edit `page.html` (layout) or `texts.json` (copy, it/en) and rebuild. The pictures of the "what you get" list in `site/assets/`
+(`schema-*.svg`, `front-*.svg`, `shot-*.png`) are real output of the app for the sample text in
+`texts.json` (`code`), with example firm data and example articles: `scripts/shots.py` asks a
+running Unifilo API for them, signed in as a development account, and takes the pictures with a
+headless Chrome (`scripts/shots.py -h`). Run it again when the sample text or the app's documents
+change. Their order is `OUTPUT_IMAGES` in `build.py`, the same as `outputs` in `texts.json`. `site/index.html` and
 `site/en/index.html` are generated and committed: never edit them by hand. The rest of `site/`
 (`assets/`, `favicon.svg`) is edited directly.
 
@@ -60,4 +62,5 @@ touches the pages or their sources. To set up, once:
 | `build.py` | Builds the two pages; a missing text stops the build |
 | `site/` | What is published: the generated pages, `assets/` (styles, script, the sample diagrams, the IBM Plex typeface in `fonts/` with its licence), `favicon.svg` |
 | `scripts/test.sh` | Verification gate |
+| `scripts/shots.py` | Remakes the pictures of the "what you get" list from a running app (needs Pillow and Chrome) |
 | `.github/workflows/pages.yml` | Publication to GitHub Pages |

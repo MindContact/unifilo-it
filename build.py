@@ -28,6 +28,34 @@ ICONS = {
     "folder": "M3 7h6l2 2h10v10H3zM3 11h18",
 }
 
+# The pictures of the "what you get" list, in the order of `outputs` in texts.json.
+# The drawings come from the app as SVG, the rest from scripts/shots.py.
+OUTPUT_IMAGES = [
+    "schema-{lang}.svg",
+    "front-{lang}.svg",
+    "shot-materials-{lang}.png",
+    "shot-circuits-{lang}.png",
+    "shot-pdf-{lang}.png",
+    "shot-labels-{lang}.png",
+]
+
+
+def image_size(path: Path) -> tuple[int, int]:
+    """Width and height of an SVG or PNG, read from the file: the page reserves the room before it loads."""
+    if path.suffix == ".png":
+        header = path.read_bytes()[16:24]
+        return int.from_bytes(header[:4], "big"), int.from_bytes(header[4:], "big")
+    size = re.search(r'<svg[^>]*\swidth="([\d.]+)"[^>]*\sheight="([\d.]+)"', path.read_text(encoding="utf-8"))
+    return round(float(size.group(1))), round(float(size.group(2)))
+
+
+def image_tag(name: str, base: str, index: int) -> str:
+    width, height = image_size(SITE / "assets" / name)
+    # Only the first is shown at the start: the page script swaps them.
+    hidden = "" if index == 0 else " hidden"
+    return f'<img data-output-image="{index}" src="{base}assets/{name}" width="{width}" height="{height}" alt="" loading="lazy"{hidden}>'
+
+
 KEYWORDS = "quadro|panel|guide|rails"
 TYPES = "sezionatore|sez|switch|isolator|magnetotermico|mt|mcb|differenziale|diff|rccb|rcd|mtd|rcbo|scaricatore|spd|modulo|module"
 TOKEN = re.compile(r'(#.*$)|("[^"]*")|(->)|(\S+)')
@@ -74,22 +102,24 @@ def render(template: str, lang: str, texts: dict) -> str:
         else '<a href="../" hreflang="it" lang="it">IT</a><strong>EN</strong>'
     )
     values["code"] = highlight(texts["code"])
-    # The front view is drawn by the app's engine from the same sample text: its size is read from the file.
-    front = (SITE / "assets" / f"front-{lang}.svg").read_text(encoding="utf-8")
-    size = re.search(r'<svg[^>]*\swidth="([\d.]+)"[^>]*\sheight="([\d.]+)"', front)
-    values["front_width"], values["front_height"] = size.group(1), size.group(2)
     # The headline is the first claim; the page script rotates the others in.
     values["h1"] = texts["claims"][0]
     values["claims"] = html.escape(json.dumps(texts["claims"], ensure_ascii=False))
-    for key in ("eyebrow", "description", "demo_alt", "front_alt"):
+    for key in ("eyebrow", "description", "demo_alt"):
         values[key] = html.escape(texts[key])
     values["steps"] = "\n".join(
         f"          <li><b>{i}</b><h3>{title}</h3><p>{text}</p></li>"
         for i, (title, text) in enumerate(texts["steps"], 1)
     )
+    # Each document of the list with its picture: real output of the app for the sample text.
+    images = [image_tag(name.format(lang=lang), values["base"], index) for index, name in enumerate(OUTPUT_IMAGES)]
     values["outputs"] = "\n".join(
-        f"          <li><h3>{title}</h3><p>{text}</p></li>" for title, text in texts["outputs"]
+        f'          <li><button type="button" data-output="{index}" aria-pressed="{"true" if index == 0 else "false"}">'
+        f"<h3>{title}</h3><p>{text}</p></button></li>"
+        for index, (title, text) in enumerate(texts["outputs"])
     )
+    values["output_images"] = "\n".join(f"              {image}" for image in images)
+    values["output_title"] = html.escape(texts["outputs"][0][0])
     # A group of features: an icon, a verb, and what it means in a few lines.
     values["groups"] = "\n".join(
         f'          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{ICONS[icon]}"/></svg>'

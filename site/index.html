@@ -121,17 +121,22 @@
         <p class="sub">Li scrivi una volta sola. Cambi una riga e si aggiornano tutti.</p>
         <div class="outputs">
           <ul class="output-list">
-          <li><h3>Schema unifilare</h3><p>Simboli, sigle, tarature, cavi e carichi. Si ridisegna a ogni tasto.</p></li>
-          <li><h3>Fronte quadro</h3><p>I dispositivi sulle guide DIN nell’ordine in cui li scrivi, con i moduli occupati e quelli liberi.</p></li>
-          <li><h3>Distinta e computo</h3><p>Dispositivi raggruppati, metri di cavo per sezione, e il totale con i prezzi del tuo catalogo.</p></li>
-          <li><h3>Tabella delle linee</h3><p>Per ogni linea: protezione, differenziale, Ib, Iz e caduta di tensione.</p></li>
-          <li><h3>PDF con cartiglio</h3><p>Logo e dati della tua impresa, committente, cantiere, data e revisione su ogni foglio.</p></li>
-          <li><h3>Etichette del quadro</h3><p>Strisce a misura dei moduli, con sigla e nome della linea. Stampi, tagli, infili.</p></li>
+          <li><button type="button" data-output="0" aria-pressed="true"><h3>Schema unifilare</h3><p>Simboli, sigle, tarature, cavi e carichi. Si ridisegna a ogni tasto.</p></button></li>
+          <li><button type="button" data-output="1" aria-pressed="false"><h3>Fronte quadro</h3><p>I dispositivi sulle guide DIN nell’ordine in cui li scrivi, con i moduli occupati e quelli liberi.</p></button></li>
+          <li><button type="button" data-output="2" aria-pressed="false"><h3>Distinta e computo</h3><p>Dispositivi raggruppati, metri di cavo per sezione, e il totale con i prezzi del tuo catalogo.</p></button></li>
+          <li><button type="button" data-output="3" aria-pressed="false"><h3>Tabella delle linee</h3><p>Per ogni linea: protezione, differenziale, Ib, Iz e caduta di tensione.</p></button></li>
+          <li><button type="button" data-output="4" aria-pressed="false"><h3>PDF con cartiglio</h3><p>Logo e dati della tua impresa, committente, cantiere, data e revisione su ogni foglio.</p></button></li>
+          <li><button type="button" data-output="5" aria-pressed="false"><h3>Etichette del quadro</h3><p>Strisce a misura dei moduli, con sigla e nome della linea. Stampi, tagli, infili.</p></button></li>
           </ul>
-          <div class="card">
-            <p class="card-head"><i></i><i></i><i></i><span>fronte quadro</span></p>
+          <div class="card output-view" aria-live="polite">
+            <p class="card-head"><i></i><i></i><i></i><span data-output-title>Schema unifilare</span></p>
             <div class="sheet">
-              <img src="assets/front-it.svg" width="476" height="342" alt="Fronte quadro con i dispositivi disposti su due guide DIN, generato dallo stesso testo" loading="lazy">
+              <img data-output-image="0" src="assets/schema-it.svg" width="860" height="552" alt="" loading="lazy">
+              <img data-output-image="1" src="assets/front-it.svg" width="476" height="342" alt="" loading="lazy" hidden>
+              <img data-output-image="2" src="assets/shot-materials-it.png" width="1619" height="930" alt="" loading="lazy" hidden>
+              <img data-output-image="3" src="assets/shot-circuits-it.png" width="1619" height="388" alt="" loading="lazy" hidden>
+              <img data-output-image="4" src="assets/shot-pdf-it.png" width="1571" height="1077" alt="" loading="lazy" hidden>
+              <img data-output-image="5" src="assets/shot-labels-it.png" width="1643" height="415" alt="" loading="lazy" hidden>
             </div>
           </div>
         </div>

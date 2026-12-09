@@ -700,13 +700,22 @@ dialog button {
   list-style: none;
 }
 
-.output-list li {
+.output-list button {
+  display: block;
+  width: 100%;
   padding: 0.8rem 0 0.8rem 1rem;
+  border: 0;
   border-left: 2px solid var(--line);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
 }
 
-.output-list li:hover {
+.output-list button[aria-pressed='true'] {
   border-left-color: var(--accent);
+  background: var(--accent-soft);
 }
 
 .output-list h3 {
@@ -718,6 +727,30 @@ dialog button {
   margin: 0;
   color: var(--muted);
   font-size: 0.96rem;
+}
+
+/* The picture of the document pointed at; it stays in view while the list is read. */
+.output-view {
+  position: sticky;
+  top: 5rem;
+}
+
+.output-view .sheet {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+}
+
+/* The pictures not shown: the rule that lays the demo image out as a block would show them all. */
+.output-view .sheet img[hidden] {
+  display: none;
+}
+
+.output-view .sheet img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  object-fit: contain;
+  object-position: center top;
 }
 
 /* The features, by what one does with them. */
