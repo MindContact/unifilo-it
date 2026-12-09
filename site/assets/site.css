@@ -574,3 +574,36 @@ footer p {
     padding: 5rem 0;
   }
 }
+
+dialog {
+  width: min(24rem, calc(100vw - 2rem));
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--ink);
+}
+
+dialog::backdrop {
+  background: rgb(11 16 23 / 0.6);
+}
+
+dialog h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.3rem;
+}
+
+dialog p {
+  margin: 0 0 1.2rem;
+  color: var(--muted);
+}
+
+dialog form {
+  display: flex;
+  justify-content: flex-end;
+}
+
+dialog button {
+  font-family: inherit;
+  cursor: pointer;
+}

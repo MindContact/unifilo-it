@@ -29,7 +29,7 @@ Edit `page.html` (layout) or `texts.json` (copy, it/en) and rebuild. `site/index
 
 | Where | Name | What |
 |---|---|---|
-| Repository variable | `APP_URL` | Public address of the app (`https://…`). The workflow writes it into `site/assets/site.js` at publish time; in the repository it stays empty, and the "open the editor" buttons then show only on `localhost`, pointing at the app's dev server |
+| Repository variable | `APP_URL` | Public address of the app (`https://…`). The workflow writes it into `site/assets/site.js` at publish time; in the repository it stays empty. While the variable is not set, the "open the editor" buttons open a "coming soon" notice instead of the app |
 
 The contact form is the [mindcontact-forms](https://forms.mindcontact.net) widget. It takes the
 site from the page's host name: that host must be listed in the `SITES` of the forms service,
@@ -43,7 +43,7 @@ License) is served from `site/assets/fonts/`, and there are no analytics or cook
 touches the pages or their sources. To set up, once:
 
 1. Settings → Pages: source "GitHub Actions", custom domain `unifilo.it`.
-2. Settings → Variables: `APP_URL`.
+2. Settings → Variables: `APP_URL`, when the app opens to the public (then run the workflow again).
 3. DNS of `unifilo.it`: the records GitHub Pages asks for an apex domain, without proxy.
 4. Add `unifilo.it` to the `SITES` of mindcontact-forms.
 

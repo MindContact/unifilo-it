@@ -1,14 +1,19 @@
-// Address of the app in production. Empty until it has one: the "open the
-// editor" buttons then show only on localhost, where they point at the dev server.
+// Address of the app in production, written in at publish time from the
+// repository variable APP_URL. Empty until the app is open to the public:
+// the "open the editor" buttons then say that it is coming soon.
 const APP_URL = '';
-const DEV_APP_URL = 'http://localhost:4310/';
 
-const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+const soon = document.getElementById('app-soon');
 for (const link of document.querySelectorAll('[data-app-link]')) {
-  const url = local ? DEV_APP_URL : APP_URL;
-  if (url) link.href = url;
-  else link.hidden = true;
+  if (APP_URL) link.href = APP_URL;
+  else
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      soon.showModal();
+    });
 }
+// A click on the backdrop closes it, like the button.
+soon.addEventListener('click', (event) => event.target === soon && soon.close());
 
 const root = document.documentElement;
 const toggle = document.getElementById('theme-toggle');

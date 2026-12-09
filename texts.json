@@ -11,6 +11,9 @@
     "theme_to_light": "Passa al tema chiaro",
     "cta_app": "Apri l’editor",
     "cta_contact": "Scrivimi",
+    "app_soon_title": "Presto disponibile",
+    "app_soon_text": "L’editor sarà presto disponibile.",
+    "app_soon_close": "Chiudi",
     "eyebrow": "Q1.1 mt 1P+N C16 -> \"Prese cucina\"",
     "claims": [
       "Scrivi il quadro. <em>Lo schema si disegna da solo.</em>",
@@ -104,6 +107,9 @@
     "theme_to_light": "Switch to light theme",
     "cta_app": "Open the editor",
     "cta_contact": "Write to me",
+    "app_soon_title": "Coming soon",
+    "app_soon_text": "The editor will be available soon.",
+    "app_soon_close": "Close",
     "eyebrow": "Q1.1 mcb 1P+N C16 -> \"Kitchen sockets\"",
     "claims": [
       "Write the panel. <em>The diagram draws itself.</em>",
