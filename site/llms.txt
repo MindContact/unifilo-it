@@ -16,6 +16,7 @@ Le verifiche di Unifilo sono indicative: aiutano a non dimenticare nulla mentre 
 - Unifilo certifica che il quadro è a norma? No. Le verifiche di Unifilo sono indicative e non sostituiscono il progetto né le verifiche secondo la norma CEI 64-8. Che uno schema è a norma lo dichiara il professionista, con la propria abilitazione: il documento riporta la sua dichiarazione e il suo nome.
 - Devo installare qualcosa? No. Unifilo si usa dal browser, su computer e tablet, con il proprio account. Chi vuole può installarlo come app dal browser.
 - In quali formati posso esportare? PDF su fogli A4 con cartiglio, SVG e DXF per i disegni, CSV per distinta, computo e tabella delle linee, più le etichette da stampare a misura dei moduli.
+- Posso farmi aiutare dal mio assistente AI? Sì. Dal profilo colleghi il tuo assistente (Claude e gli altri client MCP) con un token personale, che ritiri quando vuoi: legge la guida del linguaggio, scrive e controlla il quadro con te, lo disegna e lo salva fra i tuoi schemi, con il tuo ruolo e nei limiti del tuo piano. Le verifiche che riporta restano indicative, e dichiarare uno schema a norma resta una cosa che fai tu.
 - Il cliente deve registrarsi per vedere lo schema? No. Gli mandi un collegamento in sola lettura: vede e stampa lo schema senza account, e non vede il tuo testo.
 - Dove stanno i miei dati? Su server in Italia. I testi dei quadri restano tuoi: li esporti e li cancelli quando vuoi. Il sito e l’app non usano cookie di tracciamento né statistiche di terzi.
 

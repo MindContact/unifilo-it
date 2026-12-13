@@ -95,7 +95,8 @@
           "Parole da quadrista: mt, diff, mtd, sezionatore, spd. Quelle inglesi valgono uguale.",
           "Aiuto in linea, suggerimenti e menu comandi sempre a portata di tastiera.",
           "Blocchi di righe da riusare e modelli da cui partire: l’appartamento tipo lo scrivi una volta.",
-          "Più quadri nello stesso testo: il generale alimenta i sottoquadri e le potenze risalgono da sole."
+          "Più quadri nello stesso testo: il generale alimenta i sottoquadri e le potenze risalgono da sole.",
+          "Colleghi il tuo assistente AI (Claude e gli altri client MCP): scrive e controlla il quadro con te e lo salva fra i tuoi schemi."
         ]
       ],
       [
@@ -182,6 +183,10 @@
       [
         "In quali formati posso esportare?",
         "PDF su fogli A4 con cartiglio, SVG e DXF per i disegni, CSV per distinta, computo e tabella delle linee, più le etichette da stampare a misura dei moduli."
+      ],
+      [
+        "Posso farmi aiutare dal mio assistente AI?",
+        "Sì. Dal profilo colleghi il tuo assistente (Claude e gli altri client MCP) con un token personale, che ritiri quando vuoi: legge la guida del linguaggio, scrive e controlla il quadro con te, lo disegna e lo salva fra i tuoi schemi, con il tuo ruolo e nei limiti del tuo piano. Le verifiche che riporta restano indicative, e dichiarare uno schema a norma resta una cosa che fai tu."
       ],
       [
         "Il cliente deve registrarsi per vedere lo schema?",
@@ -295,7 +300,8 @@
           "A panel builder's words: mcb, rccb, rcbo, switch, spd. The Italian ones work just the same.",
           "Inline help, suggestions and a command menu always a keystroke away.",
           "Blocks of lines to reuse and templates to start from: the typical flat is written once.",
-          "Several panels in one text: the main board feeds the sub-boards and the powers add up by themselves."
+          "Several panels in one text: the main board feeds the sub-boards and the powers add up by themselves.",
+          "Connect your own AI assistant (Claude and the other MCP clients): it writes and checks the panel with you and saves it among your diagrams."
         ]
       ],
       [
@@ -382,6 +388,10 @@
       [
         "Which formats can I export?",
         "PDF on A4 sheets with a title block, SVG and DXF for the drawings, CSV for the bill of materials, costs and circuit table, plus labels to print at the size of the modules."
+      ],
+      [
+        "Can my own AI assistant help me?",
+        "Yes. From the profile you connect your assistant (Claude and the other MCP clients) with a personal token, which you withdraw whenever you like: it reads the guide to the language, writes and checks the panel with you, draws it and saves it among your diagrams, with your role and within the limits of your plan. The checks it reports stay indicative, and declaring a diagram compliant stays something you do."
       ],
       [
         "Does my customer need an account to see the diagram?",
