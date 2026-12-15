@@ -64,6 +64,18 @@ Le verifiche di Unifilo sono indicative: aiutano a non dimenticare nulla mentre 
 - Venti versioni per schema, da confrontare e riprendere. Cestino di trenta giorni.
 - In squadra: titolare, redattore, revisore. Storia e commenti su ogni schema.
 
+## Tre piani, tutte le funzioni
+
+Cambia solo quanti schemi salvi e quante persone lavorano con te. Prezzi al netto dell’IVA.
+
+- Monofase: 9 € al mese oppure 90 € all’anno. Fino a 50 schemi; Una persona; Tutte le funzioni.
+- Trifase: 19 € al mese oppure 190 € all’anno. Fino a 300 schemi; Fino a 5 persone; Tutte le funzioni.
+- Cabina: Su misura per studi e imprese con più squadre. Schemi senza limite; Persone senza limite; Condizioni e fattura concordate.
+
+Ti registri e provi Monofase per 7 giorni, senza carta. Monofase e Trifase li compri sulla pagina di Stripe, che vende e fattura: rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi schemi e scarichi i documenti.
+
+Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io.
+
 ## Le verifiche aiutano. La firma è tua.
 
 Le verifiche di Unifilo sono indicative: aiutano a non dimenticare nulla mentre si scrive il quadro, non sostituiscono il progetto e le verifiche secondo la norma CEI 64-8. Quando lo schema è a posto lo dichiari tu, con la tua abilitazione professionale: da lì il documento riporta la tua dichiarazione con il tuo nome.
@@ -161,6 +173,18 @@ Su server in Italia. I testi dei quadri restano tuoi: li esporti e li cancelli q
 - Search in names, customers, notes and texts.
 - Twenty versions per diagram, to compare and take up again. A thirty-day bin.
 - As a team: owner, editor, reviewer. History and comments on every diagram.
+
+## Three plans, every feature
+
+Only how many diagrams you save and how many people work with you changes. Prices exclude VAT.
+
+- Single-phase: €9 a month or €90 a year. Up to 50 diagrams; One person; Every feature.
+- Three-phase: €19 a month or €190 a year. Up to 300 diagrams; Up to 5 people; Every feature.
+- Substation: Tailored for firms with several teams. No limit on diagrams; No limit on people; Terms and invoice agreed with you.
+
+You sign up and try Single-phase for 7 days, no card asked. Single-phase and Three-phase are bought on Stripe’s page, which sells and invoices: automatic renewal, cancel whenever you like. If the plan runs out the workspace stays read-only: you open your diagrams and download the documents.
+
+Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself.
 
 ## The checks help. The signature is yours.
 

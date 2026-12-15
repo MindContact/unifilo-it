@@ -68,7 +68,7 @@
     "offer_referral_tag": "Porta un collega",
     "offer_referral_title": "{months} mesi gratis a testa",
     "offer_referral_text": "Quando ti registri ricevi un collegamento da girare ai colleghi. Per ognuno che conferma l’account, {months} mesi in più a te e a lui, fino a {maxMonths} mesi.",
-    "offer_note": "I mesi gratis si contano da quando il servizio diventa a pagamento.",
+    "offer_note": "I mesi gratis si contano dal giorno in cui ti abboni.",
     "how_h2": "Dal testo al documento in tre mosse",
     "how_sub": "Niente simboli da trascinare, niente linee da raddrizzare.",
     "steps": [
@@ -202,7 +202,54 @@
     "video_h2": "Guardalo in 40 secondi",
     "video_sub": "Il testo di un quadro scritto riga per riga, e lo schema che si disegna da solo.",
     "video_label": "Video: Unifilo in 40 secondi",
-    "nav_video": "Video"
+    "nav_video": "Video",
+    "nav_plans": "Prezzi",
+    "plans_h2": "Tre piani, tutte le funzioni",
+    "plans_sub": "Cambia solo quanti schemi salvi e quante persone lavorano con te. Prezzi al netto dell’IVA.",
+    "plans": [
+      {
+        "name": "Monofase",
+        "price": "9 €",
+        "per": "al mese",
+        "alt": "oppure 90 € all’anno",
+        "items": [
+          "Fino a 50 schemi",
+          "Una persona",
+          "Tutte le funzioni"
+        ],
+        "cta": "Prova 7 giorni",
+        "to": "signup"
+      },
+      {
+        "name": "Trifase",
+        "price": "19 €",
+        "per": "al mese",
+        "alt": "oppure 190 € all’anno",
+        "items": [
+          "Fino a 300 schemi",
+          "Fino a 5 persone",
+          "Tutte le funzioni"
+        ],
+        "cta": "Prova 7 giorni",
+        "to": "signup",
+        "main": true
+      },
+      {
+        "name": "Cabina",
+        "price": "Su misura",
+        "per": "",
+        "alt": "per studi e imprese con più squadre",
+        "items": [
+          "Schemi senza limite",
+          "Persone senza limite",
+          "Condizioni e fattura concordate"
+        ],
+        "cta": "Scrivimi",
+        "to": "contact"
+      }
+    ],
+    "plans_note": "Ti registri e provi Monofase per 7 giorni, senza carta. Monofase e Trifase li compri sulla pagina di Stripe, che vende e fattura: rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi schemi e scarichi i documenti.",
+    "plans_direct": "Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io."
   },
   "en": {
     "title": "Unifilo — Write the panel: diagram, lists and PDF come out of the text",
@@ -273,7 +320,7 @@
     "offer_referral_tag": "Bring a colleague",
     "offer_referral_title": "{months} months free each",
     "offer_referral_text": "When you sign up you get a link to pass on to colleagues. For each one who confirms their account, {months} more months for you and for them, up to {maxMonths} months.",
-    "offer_note": "The free months count from when the service becomes a paid one.",
+    "offer_note": "The free months count from the day you subscribe.",
     "how_h2": "From text to document in three moves",
     "how_sub": "No symbols to drag, no lines to straighten.",
     "steps": [
@@ -407,6 +454,53 @@
     "video_h2": "See it in 40 seconds",
     "video_sub": "The text of a panel written line by line, and the diagram drawing itself. Captions are in Italian.",
     "video_label": "Video: Unifilo in 40 seconds",
-    "nav_video": "Video"
+    "nav_video": "Video",
+    "nav_plans": "Pricing",
+    "plans_h2": "Three plans, every feature",
+    "plans_sub": "Only how many diagrams you save and how many people work with you changes. Prices exclude VAT.",
+    "plans": [
+      {
+        "name": "Single-phase",
+        "price": "€9",
+        "per": "a month",
+        "alt": "or €90 a year",
+        "items": [
+          "Up to 50 diagrams",
+          "One person",
+          "Every feature"
+        ],
+        "cta": "Try it for 7 days",
+        "to": "signup"
+      },
+      {
+        "name": "Three-phase",
+        "price": "€19",
+        "per": "a month",
+        "alt": "or €190 a year",
+        "items": [
+          "Up to 300 diagrams",
+          "Up to 5 people",
+          "Every feature"
+        ],
+        "cta": "Try it for 7 days",
+        "to": "signup",
+        "main": true
+      },
+      {
+        "name": "Substation",
+        "price": "Tailored",
+        "per": "",
+        "alt": "for firms with several teams",
+        "items": [
+          "No limit on diagrams",
+          "No limit on people",
+          "Terms and invoice agreed with you"
+        ],
+        "cta": "Write to me",
+        "to": "contact"
+      }
+    ],
+    "plans_note": "You sign up and try Single-phase for 7 days, no card asked. Single-phase and Three-phase are bought on Stripe’s page, which sells and invoices: automatic renewal, cancel whenever you like. If the plan runs out the workspace stays read-only: you open your diagrams and download the documents.",
+    "plans_direct": "Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself."
   }
 }
