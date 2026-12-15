@@ -46,7 +46,7 @@ The gate fails if any of these is stale, if the structured data is not valid JSO
 | Where | Name | What |
 |---|---|---|
 | Repository variable | `APP_URL` | Public address of the app (`https://…`). The workflow writes it into `site/assets/site.js` at publish time; in the repository it stays empty. While the variable is not set, the "open the editor" buttons open a "coming soon" notice instead of the app |
-| Repository variable | `API_URL` | Public address of the app's API (`https://…/api`). The launch offer is read from its `/promo` and shown only while the app says the offer is on, one card at a time: the founders with the seats left, then, once the seats are all taken, "bring a colleague". Every figure is the app's. Not set: no offer on the page. On `localhost` the page asks the app's dev API on port 4312 |
+| Repository variable | `API_URL` | Public address of the app's API (`https://…/api`). The launch offer is read from its `/promo` and shown only while the app says the offer is on, one card at a time: the founders with the seats left, then, once the seats are all taken, "bring a colleague". Every figure is the app's. While founder seats are left, the cards of the plans that are bought (Monofase, Trifase) lose their button and say they are on sale once the seats are taken; Cabina, asked by writing, stays as it is. Not set: no offer on the page. On `localhost` the page asks the app's dev API on port 4312 |
 
 The contact form is the [mindcontact-forms](https://forms.mindcontact.net) widget. It takes the
 site from the page's host name: that host must be listed in the `SITES` of the forms service,

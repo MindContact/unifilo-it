@@ -249,7 +249,9 @@
       }
     ],
     "plans_note": "Ti registri e provi Monofase per 7 giorni, senza carta. Monofase e Trifase li compri sulla pagina di Stripe, che vende e fattura: rinnovo automatico, disdetta quando vuoi. Se il piano scade lo spazio di lavoro resta in sola lettura: apri i tuoi schemi e scarichi i documenti.",
-    "plans_direct": "Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io."
+    "plans_direct": "Hai partita IVA italiana e preferisci la fattura elettronica? Scrivimi: ti fatturo io.",
+    "plans_wait": "In vendita quando i posti fondatore sono finiti.",
+    "plans_wait_link": "Adesso c’è l’offerta fondatori"
   },
   "en": {
     "title": "Unifilo — Write the panel: diagram, lists and PDF come out of the text",
@@ -501,6 +503,8 @@
       }
     ],
     "plans_note": "You sign up and try Single-phase for 7 days, no card asked. Single-phase and Three-phase are bought on Stripe’s page, which sells and invoices: automatic renewal, cancel whenever you like. If the plan runs out the workspace stays read-only: you open your diagrams and download the documents.",
-    "plans_direct": "Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself."
+    "plans_direct": "Italian VAT number and you would rather have an electronic invoice? Write to me: I invoice you myself.",
+    "plans_wait": "On sale once the founder seats are all taken.",
+    "plans_wait_link": "Right now there is the founders’ offer"
   }
 }

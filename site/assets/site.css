@@ -728,6 +728,21 @@ dialog button {
   margin: 0.25rem 0;
 }
 
+/* Not on sale yet: readable, plainly not the thing to click. */
+.plan-card.off {
+  border-color: var(--line);
+  opacity: 0.6;
+}
+
+/* The button row is a flex box: the attribute alone would not hide it. */
+.plan-card .actions[hidden] {
+  display: none;
+}
+
+.plan-card .plan-wait {
+  font-size: 0.9rem;
+}
+
 /* What one text gives: the list of documents beside a real front view. */
 .outputs {
   display: grid;

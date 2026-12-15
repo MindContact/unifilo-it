@@ -231,15 +231,19 @@ def render(template: str, lang: str, texts: dict) -> str:
     )
 
     # A plan: its name, what it costs, what it holds, and where its button goes (the app, or the contact form).
+    # The plans that are bought (not the one asked by writing) are marked: they are not on sale while founder seats are left.
     values["plans"] = "\n".join(
-        f'          <article class="plan-card{" main" if plan.get("main") else ""}"><p class="offer-tag">{plan["name"]}</p>'
+        f'          <article class="plan-card{" main" if plan.get("main") else ""}"{" data-plan-sold" if plan["to"] == "signup" else ""}><p class="offer-tag">{plan["name"]}</p>'
         f'<h3>{plan["price"]}{" <small>" + plan["per"] + "</small>" if plan["per"] else ""}</h3><p>{plan["alt"]}</p>'
         "<ul>" + "".join(f"<li>{item}</li>" for item in plan["items"]) + "</ul>"
         '<p class="actions"><a class="button'
         + ("" if plan.get("main") else " ghost")
         + '" href="#contact"'
         + (' data-app-link data-app-path="signup"' if plan["to"] == "signup" else "")
-        + f'>{plan["cta"]}</a></p></article>'
+        + f'>{plan["cta"]}</a></p>'
+        # Shown by the page script in place of the button while the founders' offer has seats left.
+        + (f'<p class="plan-wait" data-plan-wait hidden>{texts["plans_wait"]} <a href="#offer">{texts["plans_wait_link"]}</a>.</p>' if plan["to"] == "signup" else "")
+        + "</article>"
         for plan in texts["plans"]
     )
 
